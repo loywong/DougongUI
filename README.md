@@ -47,7 +47,7 @@ DougongUI 的设计思路与此相通：
 4. 组件与编辑辅助能力可查看 `Assets/Framework/Helper/UIHelper.unity`；事件广播工具可查看 `Assets/Plugins/Util/Notify/Test/demo.unity`。
 
 ```bash
-git clone https://github.com/loywong/dougong-ui.git
+git clone https://github.com/loywong/DougongUI.git
 ```
 
 ## 工程结构
