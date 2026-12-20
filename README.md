@@ -12,6 +12,18 @@
 
 **DougongUI** is a convention-first, composable UI framework for Unity based on UGUI. It combines strongly typed panel lifecycle and routing (`UIHub`, `UILinker`, `UIScene`), declarative object/event binding through `UIHolder` and custom Inspectors, `UIHandler` + `UIBinder` templates, reusable list/HUD/animation components, and text-driven panel configuration. Released under the MIT License as the **Community Edition**, it is designed for learning, indie projects, and team foundations. The full documentation is currently in Chinese; see the quick start below to run the sample scenes in Unity `2021.3.8f1`.
 
+## 界面预览
+
+以下截图与动图均取自本仓库 `Assets/Entry/Entry.unity` 的可运行示例（Unity `2021.3.8f1`，1280×720）：
+
+![Samples → Components → CheckDialog → 通知 快速演示](Docs/Images/quick-tour.gif)
+
+| Samples 面板 | Components 组件展示 |
+| :---: | :---: |
+| ![Samples 面板](Docs/Images/samples-panel.png) | ![Components 组件展示](Docs/Images/components-panel.png) |
+| **CheckDialog 弹窗** | **HUD 通知** |
+| ![CheckDialog 弹窗](Docs/Images/check-dialog.png) | ![HUD 通知](Docs/Images/notify.png) |
+
 ## 为什么叫斗拱
 
 斗拱不是单一装饰构件，而是由标准化的斗、拱、昂等构件，按固定法式层层咬合、组合成承托整体结构的体系。
