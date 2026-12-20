@@ -72,7 +72,6 @@ StreamingAssets
 *.DS_Store
 main.*.obb
 patch.*.obb
-ProjectSettings/ProjectVersion.txt
 Thumbs.db
 Thumbs.db.meta
 

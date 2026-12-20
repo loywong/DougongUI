@@ -36,7 +36,7 @@ DougongUI 的设计思路与此相通：
 
 ## 环境要求
 
-- **Unity**：当前工程记录的版本为 `2021.3.8f1`；其他 Unity 版本尚未经过完整验证。
+- **Unity**：基线版本为 `2021.3.8f1`，由 [ProjectSettings/ProjectVersion.txt](ProjectSettings/ProjectVersion.txt) 记录，Unity Hub 打开工程时会自动匹配该版本；其他 Unity 版本尚未经过完整验证。
 - **UI 基础**：UGUI。工程使用 Unity Package Manager 中的 `com.unity.ugui`、`com.unity.textmeshpro`、`com.unity.timeline`、`com.unity.2d.sprite` 等包，具体版本见 [Packages/manifest.json](Packages/manifest.json)。
 
 ## 快速开始
