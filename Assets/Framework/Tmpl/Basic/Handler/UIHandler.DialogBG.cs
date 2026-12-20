@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
-using LowoUN.Module.UI;
+using Dougong.Module.UI;
 
-namespace LowoUN.Business.UI {
+namespace Dougong.Business.UI {
 	public enum UIObjects4CommonDialogBG {
 		None,
 		//Btn_FullScreen,

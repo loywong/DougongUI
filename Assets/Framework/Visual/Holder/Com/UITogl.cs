@@ -2,7 +2,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace LowoUN.Module.UI.Com {
+namespace Dougong.Module.UI.Com {
 	[RequireComponent (typeof (Button))]
 	public class UITogl : UIActionBase, ISelect, IName {
 
@@ -70,7 +70,7 @@ namespace LowoUN.Module.UI.Com {
 
 		private void ToggleEffect (bool isSelete) {
 			if (_selectedGo == null) { // || _deselectedGo == null
-				Debug.LogError ("====== LowoUN-UI ===> Don't forget to set seleted flag!" + "obj id: " + curEventID + "/ host holder id: " + hostHolderInsID);
+				Debug.LogError ("====== Dougong UI ===> Don't forget to set seleted flag!" + "obj id: " + curEventID + "/ host holder id: " + hostHolderInsID);
 			} else {
 				UIHub.instance.ToggleItem (_selectedGo, isSelete);
 				if (_deselectedGo != null)

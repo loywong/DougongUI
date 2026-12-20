@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
-using LowoUN.Module.UI;
-using LowoUN.Module.UI.Com;
+using Dougong.Module.UI;
+using Dougong.Module.UI.Com;
 
-namespace LowoUN.Business.UI {
+namespace Dougong.Business.UI {
 	public partial class UIHandler {
 		public enum Objs_Coms {
 			None,

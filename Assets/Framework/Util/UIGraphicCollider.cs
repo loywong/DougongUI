@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
 
-namespace LowoUN.Module.UI {
+namespace Dougong.Module.UI {
 	public class UIGraphicCollider : MaskableGraphic {
 
 		[SerializeField]

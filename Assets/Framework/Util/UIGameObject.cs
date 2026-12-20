@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
 
-namespace LowoUN.Module.UI {
+namespace Dougong.Module.UI {
 	public static class UIGameObject {
 		//static UIGameObject() {}
 
@@ -112,7 +112,7 @@ namespace LowoUN.Module.UI {
 				}
 			} else {
 #if UNITY_EDITOR
-				Debug.LogError ("====== LowoUN-UI ===> No game object has been find!");
+				Debug.LogError ("====== Dougong UI ===> No game object has been find!");
 #endif
 			}
 		}

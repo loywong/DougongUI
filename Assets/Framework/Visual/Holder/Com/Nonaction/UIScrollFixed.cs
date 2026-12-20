@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
 
-namespace LowoUN.Module.UI.Com {
+namespace Dougong.Module.UI.Com {
 	public enum UIScrollViewDir {
 		None,
 		UV,

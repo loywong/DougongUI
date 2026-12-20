@@ -1,7 +1,7 @@
-﻿using LowoUN.Module.UI;
-using LowoUN.Util.Notify;
+﻿using Dougong.Module.UI;
+using Dougong.Util.Notify;
 
-namespace LowoUN.Business.UI {
+namespace Dougong.Business.UI {
 	public sealed class UILogic : UILogicBase {
 		private static UILogic uiLogic;
 		public static UILogic instance {

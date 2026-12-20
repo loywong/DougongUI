@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-namespace LowoUN.Module.UI.HudAction {
+namespace Dougong.Module.UI.HudAction {
 	public class UIHudAction : MonoBehaviour {
 		private static UIHudAction _instance = null;
 		public static UIHudAction instance {
@@ -12,7 +12,7 @@ namespace LowoUN.Module.UI.HudAction {
 				//		_instance = new GameObject("UIActionEffect").AddComponent<UIHudAction>();
 				//}
 				if (_instance == null)
-					Debug.LogError ("====== LowoUN-UI ===> no ui hud act util found !");
+					Debug.LogError ("====== Dougong UI ===> no ui hud act util found !");
 
 				return _instance;
 			}

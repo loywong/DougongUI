@@ -3,12 +3,12 @@ using System.Collections.Generic;
 using System.IO;
 using System.Text;
 
-//using LowoUN.Module.Asset.Patch;
-using LowoUN.Util;
+//using Dougong.Module.Asset.Patch;
+using Dougong.Util;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
-namespace LowoUN.Module.Asset {
+namespace Dougong.Module.Asset {
 	public sealed class Module_Asset : MonoBehaviour {
 		public enum Enum_LoadMode {
 			DirectReference,
@@ -32,7 +32,7 @@ namespace LowoUN.Module.Asset {
 		public static Module_Asset instance {
 			get {
 				if (_instance == null)
-					Debug.LogError ("====== LowoUN / Moduel / Asset ===> No Asset Module  found !");
+					Debug.LogError ("====== Dougong / Moduel / Asset ===> No Asset Module  found !");
 
 				return _instance;
 			}
@@ -74,7 +74,7 @@ namespace LowoUN.Module.Asset {
 				s = item.text;
 				Resources.UnloadAsset (item);
 			} else {
-				//LowoUN.Util.LogMgr.Log_Error ("Failed to load file: " + name);
+				//Dougong.Util.LogMgr.Log_Error ("Failed to load file: " + name);
 #if UNITY_EDITOR
 				UnityEngine.Debug.LogError ("Failed to load txt file: " + fileName);
 #endif
@@ -171,7 +171,7 @@ namespace LowoUN.Module.Asset {
 			if (spriteRefCacheDict.ContainsKey (imgName))
 				return spriteRefCacheDict[imgName] as Sprite;
 			else
-				Debug.LogWarning ("====== LowoUN / Module / Asset ===> Sprite: " + imgName + ", hasn't found in all atlases");
+				Debug.LogWarning ("====== Dougong / Module / Asset ===> Sprite: " + imgName + ", hasn't found in all atlases");
 
 			return sp;
 		}
@@ -207,11 +207,11 @@ namespace LowoUN.Module.Asset {
 				if (assetLoadMode == Enum_LoadMode.DirectReference) {
 					//					prefabRef = GetPrefab_DirectRef (prefabName, type);
 				} else if (assetLoadMode == Enum_LoadMode.ResourceLoad) {
-					//LowoUN.Util.Pool.ObjectsPool.GetPooledObject (prefabName);
+					//Dougong.Util.Pool.ObjectsPool.GetPooledObject (prefabName);
 					prefabRef = Resources.Load (prefabName) as GameObject;
 				} else if (assetLoadMode == Enum_LoadMode.PersistentDataPath) {
 #if UNITY_EDITOR
-					Debug.LogError ("====== LowoUN-UI ===> Assets load mode WWW has not been implemented!");
+					Debug.LogError ("====== Dougong UI ===> Assets load mode WWW has not been implemented!");
 #endif
 				}
 
@@ -227,7 +227,7 @@ namespace LowoUN.Module.Asset {
 			GameObject prefabRef = GetPrefabRef (prefabName, type);
 			if (prefabRef == null) {
 #if UNITY_EDITOR
-				Debug.LogError ("====== LowoUN-UI ===> Asset has not been find!" + prefabName);
+				Debug.LogError ("====== Dougong UI ===> Asset has not been find!" + prefabName);
 #endif
 			} else {
 				gameObj = GameObject.Instantiate (prefabRef) as GameObject;
@@ -260,7 +260,7 @@ namespace LowoUN.Module.Asset {
 				//}
 			} else {
 #if UNITY_EDITOR
-				Debug.LogWarning ("====== LowoUN-UI ===> Instantiate failed with : " + prefabName);
+				Debug.LogWarning ("====== Dougong UI ===> Instantiate failed with : " + prefabName);
 #endif
 			}
 

@@ -1,13 +1,13 @@
 ﻿using UnityEngine;
 
-namespace LowoUN.Module.Cameras {
+namespace Dougong.Module.Cameras {
 	public class Module_Camera : MonoBehaviour {
 
 		private static Module_Camera _instance = null;
 		public static Module_Camera instance {
 			get {
 				if (_instance == null) {
-					Debug.LogError ("====== LowoUN / Module / Camera ===> hasn't found this module.");
+					Debug.LogError ("====== Dougong / Module / Camera ===> hasn't found this module.");
 				}
 				return _instance;
 			}

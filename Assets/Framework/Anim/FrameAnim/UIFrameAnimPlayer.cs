@@ -2,7 +2,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace LowoUN.Module.UI {
+namespace Dougong.Module.UI {
 	[RequireComponent (typeof (Image))]
 	public class UIFrameAnimPlayer : MonoBehaviour {
 		[SerializeField]

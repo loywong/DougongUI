@@ -1,9 +1,9 @@
-﻿using LowoUN.Util;
+﻿using Dougong.Util;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-namespace LowoUN.Module.UI.UGUI {
+namespace Dougong.Module.UI.UGUI {
 	public class UGUIUtil {
 		/// <summary>
 		/// create canvas

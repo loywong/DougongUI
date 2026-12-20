@@ -1,9 +1,9 @@
 ﻿#pragma warning disable 0649//ignore default value null
-using LowoUN.Module.UI.Com;
+using Dougong.Module.UI.Com;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace LowoUN.Module.UI.HUDText {
+namespace Dougong.Module.UI.HUDText {
     public class UText_Prog : MonoBehaviour, IUTxt {
         //public CanvasGroup layoutRoot = null;
         //public Text insText = null;

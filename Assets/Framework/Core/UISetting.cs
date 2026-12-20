@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-namespace LowoUN.Module.UI {
+namespace Dougong.Module.UI {
 	[ExecuteInEditMode]
 	public class UISetting : MonoBehaviour {
 		public bool enableCloseByDarkBg = true;
@@ -9,7 +9,7 @@ namespace LowoUN.Module.UI {
 		public static UISetting instance {
 			get {
 				if (_instance == null)
-					Debug.LogWarning ("====== LowoUN-UI ===> no settings GameObject for ui!");
+					Debug.LogWarning ("====== Dougong UI ===> no settings GameObject for ui!");
 
 				return _instance;
 			}

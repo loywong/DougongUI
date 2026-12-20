@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-namespace LowoUN.Module.UI {
+namespace Dougong.Module.UI {
 	public class UIEfxDepth : MonoBehaviour {
 		public int order;
 		//public bool isUI = true;

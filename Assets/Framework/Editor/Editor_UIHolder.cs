@@ -1,10 +1,10 @@
 ﻿using System.Collections.Generic;
 using System.Reflection;
-using LowoUN.Business.UI;
+using Dougong.Business.UI;
 using UnityEditor;
 using UnityEngine;
 
-namespace LowoUN.Module.UI.Com {
+namespace Dougong.Module.UI.Com {
 	[CustomEditor (typeof (UIHolder))]
 	public class Editor_UIHolder : Editor {
 		//Layout ///////////////////////////////////////////////////////////////

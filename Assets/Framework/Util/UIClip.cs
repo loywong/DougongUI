@@ -5,7 +5,7 @@ using UnityEngine.UI;
 /// Clip out screen UIHolder, Author by shenmo
 /// Be careful with the UIHolder Active status
 /// </summary>
-namespace LowoUN.Module.UI {
+namespace Dougong.Module.UI {
 	public class UIClip {
 		static private bool _enable = true;
 

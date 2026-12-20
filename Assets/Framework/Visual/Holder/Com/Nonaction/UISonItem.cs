@@ -1,10 +1,10 @@
 ﻿#pragma warning disable 0649//ignore default value null
 using System;
 using System.Collections.Generic;
-using LowoUN.Business.UI;
+using Dougong.Business.UI;
 using UnityEngine;
 
-namespace LowoUN.Module.UI.Com {
+namespace Dougong.Module.UI.Com {
 	public class UISonItem : UIActionBase {
 #if UNITY_EDITOR
 		[SerializeField]
@@ -61,7 +61,7 @@ namespace LowoUN.Module.UI.Com {
 				//----------------- load item ui -----------------
 
 				if (itemGameObj == null) {
-					Debug.LogError ("====== LowoUN-UI ===> doesn't find the prefab with name: " + itemPanelPrefab);
+					Debug.LogError ("====== Dougong UI ===> doesn't find the prefab with name: " + itemPanelPrefab);
 				} else {
 					itemGameObj.name = itemPanelType.ToString ();
 
@@ -99,7 +99,7 @@ namespace LowoUN.Module.UI.Com {
 				CheckToLoadNewItem ();
 				UpdateItemsInfo (item);
 			} else {
-				Debug.LogWarning ("====== LowoUN-UI ===> son item data exception");
+				Debug.LogWarning ("====== Dougong UI ===> son item data exception");
 			}
 
 			return _holderInsID;
@@ -110,14 +110,14 @@ namespace LowoUN.Module.UI.Com {
 		private void UpdateItemsInfo<T> (T item) {
 			if (gameObjList != null && gameObjList.Count > 0) {
 				if (gameObjList[0].GetComponent<UIHolder> () == null) {
-					Debug.LogWarning ("====== LowoUN-UI ===> Don't forget to add UIHolder component to the list item game object.");
+					Debug.LogWarning ("====== Dougong UI ===> Don't forget to add UIHolder component to the list item game object.");
 				} else {
 					uiholdType = gameObjList[0].GetComponent<UIHolder> ().typeID;
 					uiholdInstanceID = gameObjList[0].GetComponent<UIHolder> ().insID;
 					UILinker.instance.SetHolderItemInfo (uiholdType, uiholdInstanceID, item);
 				}
 			} else {
-				Debug.LogWarning ("====== LowoUN-UI ===> no gameObj for son item.");
+				Debug.LogWarning ("====== Dougong UI ===> no gameObj for son item.");
 			}
 		}
 	}

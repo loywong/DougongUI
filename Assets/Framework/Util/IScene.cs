@@ -1,4 +1,4 @@
-﻿namespace LowoUN.Module.UI {
+﻿namespace Dougong.Module.UI {
 	public interface IScene {
 		void OnEnter ();
 		void OnExit ();

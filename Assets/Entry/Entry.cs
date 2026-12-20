@@ -8,11 +8,11 @@
  * Maintain		: //[date] desc
  ****************************************************************/
 
-using LowoUN.Business.UI;
-using LowoUN.Util.Notify;
+using Dougong.Business.UI;
+using Dougong.Util.Notify;
 using UnityEngine;
 
-namespace LowoUN {
+namespace Dougong {
 	public class Entry : MonoBehaviour {
 		[SerializeField] private Enum_GameState _startGameState = Enum_GameState.Login;
 		[SerializeField] private float _timeSpeed = 1;

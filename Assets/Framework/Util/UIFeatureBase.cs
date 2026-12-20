@@ -1,4 +1,4 @@
-﻿namespace LowoUN.Module.UI {
+﻿namespace Dougong.Module.UI {
 	public abstract class UIFeatureBase {
 		private bool hasInit = false;
 
@@ -7,7 +7,7 @@
 				hasInit = true;
 				//				_instance = this;
 			} else {
-				throw new System.Exception (" ====== LowoUN ===> !!!!!! Forbid to instantiate the Global Feature class: " + this + " repeatedly");
+				throw new System.Exception (" ====== Dougong ===> !!!!!! Forbid to instantiate the Global Feature class: " + this + " repeatedly");
 			}
 		}
 

@@ -1,6 +1,6 @@
 using System;
 
-namespace LowoUN.Util {
+namespace Dougong.Util {
 	public class CRC32 {
 		static UInt32[] crcTable = {
 			0x0, 0x77073096, 0xee0e612c, 0x990951ba, 0x76dc419, 0x706af48f, 0xe963a535, 0x9e6495a3,  

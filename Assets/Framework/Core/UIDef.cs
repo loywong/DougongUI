@@ -1,10 +1,10 @@
 ﻿using System;
 using UnityEngine;
 
-using UIPanelClass = LowoUN.Business.UI.UIPanelClass;
-using UIPanelType = LowoUN.Business.UI.UIPanelType;
+using UIPanelClass = Dougong.Business.UI.UIPanelClass;
+using UIPanelType = Dougong.Business.UI.UIPanelType;
 
-namespace LowoUN.Module.UI {
+namespace Dougong.Module.UI {
 	//???
 	public enum UIEnum_Module_Bubble_Say {
 		Op_Atk,

@@ -2,14 +2,14 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace LowoUN.Module.UI.HUDText {
+namespace Dougong.Module.UI.HUDText {
 	[ExecuteInEditMode]
 	public class UIHudText_Notify_CacheTwo : MonoBehaviour {
 		private static UIHudText_Notify_CacheTwo _instance = null;
 		public static UIHudText_Notify_CacheTwo instance {
 			get {
 				if (_instance == null)
-					Debug.LogError ("====== LowoUN-UI ===> no UIHudText_CacheTwo ins found !");
+					Debug.LogError ("====== Dougong UI ===> no UIHudText_CacheTwo ins found !");
 
 				return _instance;
 			}

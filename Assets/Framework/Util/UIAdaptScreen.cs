@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
 
-namespace LowoUN.Module.UI {
+namespace Dougong.Module.UI {
 	public class UIAdaptScreen : MonoBehaviour {
 		private CanvasScaler canvasScaler;
 		private CanvasScaler.ScaleMode scaleMode;
@@ -15,7 +15,7 @@ namespace LowoUN.Module.UI {
 				//if (_instance == null)
 				//	_instance = new GameObject("UIAdaptScreen").AddComponent<UIAdaptScreen>();
 				if (_instance == null)
-					Debug.LogError ("====== LowoUN-UI ===> don't forget add script 'UIAdaptScreen' !!!");
+					Debug.LogError ("====== Dougong UI ===> don't forget add script 'UIAdaptScreen' !!!");
 
 				return _instance;
 			}
@@ -23,7 +23,7 @@ namespace LowoUN.Module.UI {
 
 		void Awake () {
 			if (_instance != null) {
-				Debug.LogError ("====== LowoUN-UI ===> UIAdaptScreen - add to gameobject repeatedly is Forbidden");
+				Debug.LogError ("====== Dougong UI ===> UIAdaptScreen - add to gameobject repeatedly is Forbidden");
 			} else {
 				_instance = this;
 

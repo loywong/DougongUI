@@ -1,4 +1,4 @@
-﻿namespace LowoUN.Module.UI {
+﻿namespace Dougong.Module.UI {
 	public interface IName {
 		void SetName (string name);
 	}

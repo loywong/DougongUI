@@ -2,7 +2,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace LowoUN.Module.UI.Com {
+namespace Dougong.Module.UI.Com {
 	public class UIProg : MonoBehaviour, IProgress {
 		[SerializeField]
 		private UIFrameAnimPlayer frameAnim;
@@ -26,13 +26,13 @@ namespace LowoUN.Module.UI.Com {
 			if (isUseSlider) {
 				if (progBar_Slider == null) {
 #if UNITY_EDITOR
-					Debug.LogWarning (" ====== LowoUN-UI ===> Don't forget to set progerss bar _ Slider Type!");
+					Debug.LogWarning (" ====== Dougong UI ===> Don't forget to set progerss bar _ Slider Type!");
 #endif
 				}
 			} else {
 				if (progBar_Img == null) {
 #if UNITY_EDITOR
-					Debug.LogWarning ("  ====== LowoUN-UI ===> Don't forget to set progerss bar _ Imgae Type!");
+					Debug.LogWarning ("  ====== Dougong UI ===> Don't forget to set progerss bar _ Imgae Type!");
 #endif
 				} else {
 					progBar_Img.type = Image.Type.Filled;
@@ -58,7 +58,7 @@ namespace LowoUN.Module.UI.Com {
 			float rate;
 			if (max == 0) {
 #if UNITY_EDITOR
-				Debug.LogWarning ("====== LowoUN-UI ===> [progress bar] max value should not be 0 !!! ");
+				Debug.LogWarning ("====== Dougong UI ===> [progress bar] max value should not be 0 !!! ");
 #endif
 				cur = 0;
 				rate = 0;

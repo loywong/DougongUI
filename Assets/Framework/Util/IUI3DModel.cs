@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-namespace LowoUN.Module.UI {
+namespace Dougong.Module.UI {
 	public interface IUI3DModel {
 		//void UpdateModel<T> (T chara);
 		//void UpdateModel(int charaClassTypID);

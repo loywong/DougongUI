@@ -1,9 +1,9 @@
 ﻿#pragma warning disable 0649//ignore default value null
-using LowoUN.Util.Notify;
+using Dougong.Util.Notify;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-namespace LowoUN.Module.UI {
+namespace Dougong.Module.UI {
 	[RequireComponent (typeof (UIGraphicCollider))]
 	public class UIEventRedirect : MonoBehaviour, IPointerClickHandler, IDragHandler, IEndDragHandler {
 		[SerializeField]

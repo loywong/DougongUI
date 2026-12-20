@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace LowoUN.Module.UI {
+namespace Dougong.Module.UI {
     public abstract class UIBinder {
 		protected Action<int>                       onPlayEfx; //Efx_Particle // particular for efx object to just play
 		//protected Action<int, string>             onPlayAnim;//Efx_Anim     // just play anim effect object ------> by using custom UIStateType 1,2,3 
@@ -148,7 +148,7 @@ namespace LowoUN.Module.UI {
 		protected abstract void OnEnd ();//should reset all variables
 		private void OnEndSon (){
 			//1, unload lists' items
-			//TODO [LowoUN-UI]: clear list items' id when holder on end.
+			//TODO [Dougong UI]: clear list items' id when holder on end.
 			foreach (var insIDs in lstItems.Values) {
 				if(insIDs != null && insIDs.Count > 0)
 					insIDs.ForEach(i => UIHub.instance.CloseUI (i));

@@ -2,7 +2,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace LowoUN.Module.UI.HUDText {
+namespace Dougong.Module.UI.HUDText {
     public class UText_Notify : MonoBehaviour, IUTxt {
         //public CanvasGroup layoutRoot = null;
         //public Text insText = null;

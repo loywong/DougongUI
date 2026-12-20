@@ -1,6 +1,6 @@
 ﻿using System.Collections.Generic;
 
-namespace LowoUN.Util.Notify {
+namespace Dougong.Util.Notify {
     public class EventConfig {
         public static List<EventGroup> groupList = null;
 

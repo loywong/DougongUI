@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Linq;
 
-namespace LowoUN.Util.Notify {
+namespace Dougong.Util.Notify {
     public enum MessengerMode {
         DONT_REQUIRE_LISTENER,
         REQUIRE_LISTENER,
@@ -37,7 +37,7 @@ namespace LowoUN.Util.Notify {
                 return null;
 
             } catch (Exception ex) {
-                UnityEngine.Debug.Log (" ====== LowoUN ===> Messenger GetInvocationList error : " + ex.Message);
+                UnityEngine.Debug.Log (" ====== Dougong ===> Messenger GetInvocationList error : " + ex.Message);
             }
 
             return null;

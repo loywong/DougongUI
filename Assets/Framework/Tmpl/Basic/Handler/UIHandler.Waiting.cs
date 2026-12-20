@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
-using LowoUN.Module.UI;
+using Dougong.Module.UI;
 
-namespace LowoUN.Business.UI {
+namespace Dougong.Business.UI {
 	public partial class UIHandler {
 		public enum Objs_CommonWaiting {
 			None,

@@ -1,8 +1,8 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
 
-namespace LowoUN.Module.UI.HUDText {
-	public class UText_Damage : MonoBehaviour //, IUTxt LowoUN.Module.UI.HUDText.UText
+namespace Dougong.Module.UI.HUDText {
+	public class UText_Damage : MonoBehaviour //, IUTxt Dougong.Module.UI.HUDText.UText
 	{
 		public System.Action<UText_Damage> onAnimComplete;
 

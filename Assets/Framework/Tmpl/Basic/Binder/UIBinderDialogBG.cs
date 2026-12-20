@@ -1,6 +1,6 @@
-﻿using LowoUN.Module.UI;
+﻿using Dougong.Module.UI;
 
-namespace LowoUN.Business.UI {
+namespace Dougong.Business.UI {
 	public class UIBinderDialogBG : UIBinder {
 		public UIBinderDialogBG (int uiPanelType, int instanceID) : base (uiPanelType, instanceID) {
 

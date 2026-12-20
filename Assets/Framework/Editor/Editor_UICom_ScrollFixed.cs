@@ -2,7 +2,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace LowoUN.Module.UI.Com {
+namespace Dougong.Module.UI.Com {
 	[CustomEditor (typeof (UIScrollFixed))]
 	public class Editor_UICom_ScrollFixed : Editor {
 

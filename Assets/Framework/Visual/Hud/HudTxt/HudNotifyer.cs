@@ -1,7 +1,7 @@
-﻿using LowoUN.Util;
+﻿using Dougong.Util;
 using UnityEngine;
 
-namespace LowoUN.Module.UI.HUDText {
+namespace Dougong.Module.UI.HUDText {
 	[System.Serializable]
 	public class HudNotifyer {
 		[SerializeField]

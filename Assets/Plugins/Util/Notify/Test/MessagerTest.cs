@@ -1,4 +1,4 @@
-﻿using LowoUN.Util.Notify;
+﻿using Dougong.Util.Notify;
 using UnityEngine;
 
 public class MessagerTest : MonoBehaviour {

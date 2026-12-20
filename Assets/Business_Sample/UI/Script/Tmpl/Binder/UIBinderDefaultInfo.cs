@@ -1,6 +1,6 @@
-﻿using LowoUN.Module.UI;
+﻿using Dougong.Module.UI;
 
-namespace LowoUN.Business.UI {
+namespace Dougong.Business.UI {
     using HolderObjs = UIHandler.Objs_DefaultInfo;
 
     public class UIBinderDefaultInfo : UIBinder {

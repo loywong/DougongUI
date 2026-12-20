@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
-using LowoUN.Module.UI;
+using Dougong.Module.UI;
 
-namespace LowoUN.Business.UI {
+namespace Dougong.Business.UI {
 	using HolderObjs = UIHandler.Objs_CheckDialog_Warning;
 
 	public class UIBinderCheckDialog_Warning : UIBinder {

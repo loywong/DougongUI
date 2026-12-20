@@ -2,7 +2,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace LowoUN.Module.UI.Com {
+namespace Dougong.Module.UI.Com {
 	public class UITooltip : UIActionBase {
 		[SerializeField]
 		private GameObject obj;
@@ -41,7 +41,7 @@ namespace LowoUN.Module.UI.Com {
 
 		// Update is called once per frame
 		void Update () {
-			//TODO [LowoUN-UI]: timer for short/long press operation
+			//TODO [Dougong UI]: timer for short/long press operation
 		}
 	}
 }

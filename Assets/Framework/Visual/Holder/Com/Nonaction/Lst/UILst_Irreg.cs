@@ -1,11 +1,11 @@
 ﻿#pragma warning disable 0649//ignore default value null
 using System;
 using System.Collections.Generic;
-using LowoUN.Business.UI;
+using Dougong.Business.UI;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace LowoUN.Module.UI.Com {
+namespace Dougong.Module.UI.Com {
 	public class UILst_Irreg : UIActionBase, ILst {
 #if UNITY_EDITOR
 		[SerializeField]
@@ -126,7 +126,7 @@ namespace LowoUN.Module.UI.Com {
 
 		private void ResetNewLoadGameObj (GameObject itemGameObj) {
 			if (itemGameObj == null) {
-				Debug.LogError ("====== LowoUN-UI ===> Don't forget to set list item reference with prefab name: " + itemPanelPrefab);
+				Debug.LogError ("====== Dougong UI ===> Don't forget to set list item reference with prefab name: " + itemPanelPrefab);
 			} else {
 				Transform itemTrans = itemGameObj.transform;
 				itemTrans.SetParent (transform);
@@ -238,7 +238,7 @@ namespace LowoUN.Module.UI.Com {
 					gameObjList[i].GetComponent<UIHolder> ().onCallEvent4List = OnClickFromItem;
 				} else {
 #if UNITY_EDITOR
-					Debug.LogWarning ("====== LowoUN-UI ===> Dont forget add UIHolder for list item!!! on holder with ID: " + hostHolderInsID);
+					Debug.LogWarning ("====== Dougong UI ===> Dont forget add UIHolder for list item!!! on holder with ID: " + hostHolderInsID);
 #endif
 				}
 			}
@@ -399,7 +399,7 @@ namespace LowoUN.Module.UI.Com {
 
 				for (int i = 0; i < itemList.Count && i < gameObjList.Count; i++) {
 					if (gameObjList[i].GetComponent<UIHolder> () == null) {
-						Debug.LogWarning ("====== LowoUN-UI ===> Don't forget to add UIHolder to the list component on the panel with holder id: " + hostHolderInsID);
+						Debug.LogWarning ("====== Dougong UI ===> Don't forget to add UIHolder to the list component on the panel with holder id: " + hostHolderInsID);
 					} else {
 						uiholdType = gameObjList[i].GetComponent<UIHolder> ().typeID;
 						uiholdInstanceID = gameObjList[i].GetComponent<UIHolder> ().insID;

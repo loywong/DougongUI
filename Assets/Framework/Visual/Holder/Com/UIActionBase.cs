@@ -1,7 +1,7 @@
 ﻿using System;
 using UnityEngine;
 
-namespace LowoUN.Module.UI.Com {
+namespace Dougong.Module.UI.Com {
 	public enum UIActionType {
 		None,
 		PressDown,

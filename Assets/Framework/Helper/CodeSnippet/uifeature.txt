@@ -1,9 +1,9 @@
-using LowoUN.Util;
+using Dougong.Util;
 
-namespace LowoUN.Business.UI.Feature {
+namespace Dougong.Business.UI.Feature {
 	public class UIFeature_$fn$ : UIFeatureBase {
 		public static UIFeature_$fn$ instance{get{ return _instance as UIFeature_$fn$; }}
-		private static LowoUN.Util.UIFeatureBase _instance;
+		private static Dougong.Util.UIFeatureBase _instance;
 		public UIFeature_$fn$ () {
 			_instance = this;
 		}

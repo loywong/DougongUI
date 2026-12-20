@@ -3,10 +3,10 @@ using UnityEngine.UI;
 using UnityEditor;
 using System.Collections.Generic;
 using System.Reflection;
-using LowoUN.Business.UI;
-using LowoUN.Util;
+using Dougong.Business.UI;
+using Dougong.Util;
 
-namespace LowoUN.Module.UI.Com {
+namespace Dougong.Module.UI.Com {
     [CustomEditor(typeof(UILst_Irreg))]
 	public class Editor_UICom_LstIrreg : Editor {
 		private SerializedObject   obj;

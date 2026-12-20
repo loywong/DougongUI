@@ -1,9 +1,9 @@
 ﻿using System.Collections.Generic;
-using LowoUN.Module.UI;
-using LowoUN.Module.UI.HUDText;
-using LowoUN.Util.Notify;
+using Dougong.Module.UI;
+using Dougong.Module.UI.HUDText;
+using Dougong.Util.Notify;
 
-namespace LowoUN.Business.UI {
+namespace Dougong.Business.UI {
 	using HolderObjs = UIHandler.Objs_Samples;
 
 	public class UIBinderSamples : UIBinder {

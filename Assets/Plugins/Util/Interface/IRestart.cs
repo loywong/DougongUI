@@ -1,4 +1,4 @@
-﻿namespace LowoUN.Util {
+﻿namespace Dougong.Util {
 	public interface IRestart {
 		void OnReset ();
 	}

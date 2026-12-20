@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 using UnityEngine.EventSystems;
 
-namespace LowoUN.Module.UI {
+namespace Dougong.Module.UI {
     public class UIDragHelper : MonoBehaviour, IDragHandler, IEndDragHandler, IDropHandler {
         private Vector2 curDragPos = new Vector2 (-1f, -1f);
         private Vector2 newDragPos;

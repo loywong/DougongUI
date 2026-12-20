@@ -1,6 +1,6 @@
-﻿using LowoUN.Module.UI;
+﻿using Dougong.Module.UI;
 
-namespace LowoUN.Business.UI {
+namespace Dougong.Business.UI {
 	public class UIBinderCheckDialog_Medal : UIBinder {
 		public UIBinderCheckDialog_Medal (int uiPanelType, int instanceID) : base (uiPanelType, instanceID) {
 

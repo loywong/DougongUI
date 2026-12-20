@@ -2,7 +2,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace LowoUN.Module.UI {
+namespace Dougong.Module.UI {
 	public class UIAnimLegacyForUGUI : MonoBehaviour {
 		Color newColor = Color.clear;
 

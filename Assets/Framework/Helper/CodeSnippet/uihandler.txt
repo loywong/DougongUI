@@ -1,7 +1,7 @@
 using System.Collections.Generic;
-using LowoUN.Module.UI;
+using Dougong.Module.UI;
 
-namespace LowoUN.Business.UI {
+namespace Dougong.Business.UI {
 	public partial class UIHandler {
 		public enum Objs_$expression$ {
 			None,
@@ -59,7 +59,7 @@ namespace LowoUN.Business.UI {
 		[UIActionAtt((int)Evts_$expression$.Btn_Close, UIPanelType.$expression$)]
 		public void Close_$expression$(params object[] arr) {
 			//NotifyMgr.Broadcast<int> ("u2u_pve_selectStageExplore", (int)arr[0], (int)arr[1]);
-			//LowoUN.Util.Notify.NotifyMgr.Broadcast ("u2u_hero_check-card");
+			//Dougong.Util.Notify.NotifyMgr.Broadcast ("u2u_hero_check-card");
 		}
 		#endregion
 	}

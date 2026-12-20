@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
-using LowoUN.Module.UI;
+using Dougong.Module.UI;
 using UnityEngine;
 
-namespace LowoUN.Business.UI {
+namespace Dougong.Business.UI {
 	using HolderObjs = UIHandler.Objs_CheckDialog;
 
 	public class UIBinderCheckDialog : UIBinder {

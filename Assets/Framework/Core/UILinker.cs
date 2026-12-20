@@ -4,16 +4,16 @@ using System;
 using System.Collections.Generic;
 using System.Reflection;
 
-using LowoUN.Module.UI.Com;
-using LowoUN.Util;
-using LowoUN.Util.Notify;
-using LowoUN.Util.Log;
+using Dougong.Module.UI.Com;
+using Dougong.Util;
+using Dougong.Util.Notify;
+using Dougong.Util.Log;
 
-using UIHandler = LowoUN.Business.UI.UIHandler;
-using UIPanelClass = LowoUN.Business.UI.UIPanelClass;
-using UIPanelType = LowoUN.Business.UI.UIPanelType;
+using UIHandler = Dougong.Business.UI.UIHandler;
+using UIPanelClass = Dougong.Business.UI.UIPanelClass;
+using UIPanelType = Dougong.Business.UI.UIPanelType;
 
-namespace LowoUN.Module.UI {
+namespace Dougong.Module.UI {
 	public sealed class UILinker {
 		private static UILinker _instance;
 		public static UILinker instance {
@@ -130,7 +130,7 @@ namespace LowoUN.Module.UI {
 				holder.GetBinder ().OnAwake ();
 
 			//#if UNITY_EDITOR
-			//Debug.Log(LowoUN.Comment.UI() + "Type: " + holder.typeID.ToString() + " / insID: " + holder.insID.ToString());
+			//Debug.Log(Dougong.Comment.UI() + "Type: " + holder.typeID.ToString() + " / insID: " + holder.insID.ToString());
 			//#endif
 		}
 
@@ -152,7 +152,7 @@ namespace LowoUN.Module.UI {
 		}
 
 		public void ResetUIHolder (UIHolder uiHolder) {
-			//TODO [LowoUN-UI]:set ui Holder Default layout by it's binder!!!
+			//TODO [Dougong UI]:set ui Holder Default layout by it's binder!!!
 		}
 
 		private void HandleHolderDelegate (UIHolder holder, bool isAdd) {
@@ -200,7 +200,7 @@ namespace LowoUN.Module.UI {
 					return cachePanelAssetDict[p.ToString ()].ToArray ();
 			}
 
-			Debug.LogWarning ("====== LowoUN-UI ===> No such enum element : " + p);
+			Debug.LogWarning ("====== Dougong UI ===> No such enum element : " + p);
 			return new string[] { "" };
 		}
 
@@ -234,7 +234,7 @@ namespace LowoUN.Module.UI {
 				}
 			} else {
 #if UNITY_EDITOR
-				Debug.LogWarningFormat ("====== LowoUN-UI ===> holder id: {0} had been removed !", holderID);
+				Debug.LogWarningFormat ("====== Dougong UI ===> holder id: {0} had been removed !", holderID);
 #endif
 			}
 		}
@@ -441,7 +441,7 @@ namespace LowoUN.Module.UI {
 		}
 
 		public void UpdateLstInfi<T> (int holderID, int objID, List<T> listInfo) {
-			//TODO [LowoUN-UI]: implement the infinite list
+			//TODO [Dougong UI]: implement the infinite list
 			//uiHolderDict[holderID].SetListCon(objID, listInfo??new List<T>());
 			//UpdateStateEff (holderID, objID, UIStateType.ValueChange);
 		}
@@ -491,7 +491,7 @@ namespace LowoUN.Module.UI {
 					cachePanelClassDict[field.Name] = ((UIPrefabDesc) objs[0]).prefabClass;
 				} else {
 #if UNITY_EDITOR
-					Debug.Log ("====== LowoUN-UI ===> no panel found for UIPanelType: " + field.Name + " when Cache Panel Asset!");
+					Debug.Log ("====== Dougong UI ===> no panel found for UIPanelType: " + field.Name + " when Cache Panel Asset!");
 #endif
 				}
 			}
@@ -512,7 +512,7 @@ namespace LowoUN.Module.UI {
 			}
 		}
 
-		// = false, = LowoUN.Module.Asset.Enum_AssetType.UI_General
+		// = false, = Dougong.Module.Asset.Enum_AssetType.UI_General
 		//和UIHub.instance.LoadUI 不一样，不需要判断是dialog就要加载darkBG
 		public GameObject LoadUI4ChildHolder (string uiPanelPrefab) { //, bool isDialog, Enum_UIAsset assetType
 			//			if (isDialog) {
@@ -524,7 +524,7 @@ namespace LowoUN.Module.UI {
 			return UIAsset.instance.LoadPanelByName (uiPanelPrefab, Enum_UIAsset.Son);
 		}
 
-		// = LowoUN.Module.Asset.Enum_AssetType.UI_General
+		// = Dougong.Module.Asset.Enum_AssetType.UI_General
 		//和UIHub.instance.LoadUI 不一样，不需要判断是dialog就要加载darkBG
 		public GameObject LoadUI4ChildHolder (UIPanelType uiPanelType) { //, Enum_UIAsset assetType
 			//			bool isDialog = CheckPanelIsDialog ((int)uiPanelType);

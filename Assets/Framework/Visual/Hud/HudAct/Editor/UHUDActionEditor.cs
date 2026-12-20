@@ -1,7 +1,7 @@
 ﻿using UnityEditor;
 using UnityEngine;
 
-namespace LowoUN.Module.UI.HudAction {
+namespace Dougong.Module.UI.HudAction {
 	[CustomEditor (typeof (UHUDAction))]
 	public class UHUDActionEffectEditor : Editor {
 		private UHUDAction m_Target = null;

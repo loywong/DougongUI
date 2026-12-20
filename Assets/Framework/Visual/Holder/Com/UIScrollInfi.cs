@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace LowoUN.Module.UI.Com {
+namespace Dougong.Module.UI.Com {
 	[RequireComponent (typeof (ScrollRect))]
 	public class UIScrollInfi : UIActionBase {
 		enum Direction {
