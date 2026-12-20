@@ -1,20 +1,20 @@
-# Dougong UI · 斗拱 UI
+# DougongUI · 斗拱 UI
 
 **以强规范、模板与绑定组合界面的 Unity UI 框架。**
 
-*Dougong UI is a convention-first, composable UI framework for Unity.*
+*DougongUI is a convention-first, composable UI framework for Unity.*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-> 本仓库是 **Dougong UI Community Edition（社区版）**，采用 MIT 许可，面向学习、独立项目与团队基础使用。社区版以稳定为主，采用尽力而为的小幅维护策略，详见 [MAINTAINING.md](MAINTAINING.md)。
+> 本仓库是 **DougongUI Community Edition（社区版）**，采用 MIT 许可，面向学习、独立项目与团队基础使用。社区版以稳定为主，采用尽力而为的小幅维护策略，详见 [MAINTAINING.md](MAINTAINING.md)。
 
 ## 为什么叫斗拱
 
 斗拱不是单一装饰构件，而是由标准化的斗、拱、昂等构件，按固定法式层层咬合、组合成承托整体结构的体系。
 
-Dougong UI 的设计思路与此相通：
+DougongUI 的设计思路与此相通：
 
-| 斗拱 | Dougong UI |
+| 斗拱 | DougongUI |
 | --- | --- |
 | 标准化的构件 | `UIHolder`、内置组件、Binder 与 Handler 模板 |
 | 固定营造法式 | 强规范的类型映射、枚举生成、特性约束与文本配置 |
@@ -59,7 +59,7 @@ Assets/
 │   ├── UI/Script/                 # UIHandler.cs、UILogic.cs 及 Tmpl 模板实例
 │   ├── UI/Art/                    # 示例面板 Prefab 与动画
 │   └── INI/                       # 图集、层级与场景默认界面配置
-├── Framework/                     # Dougong UI 框架主体
+├── Framework/                     # DougongUI 框架主体
 │   ├── Core/                      # UIHub、UILinker、UIBinder、UIDef、UIScene 等核心
 │   ├── Visual/                    # UIHolder、交互组件、列表与 HUD 组件
 │   ├── Anim/                      # 动画、状态与事件反馈
@@ -81,14 +81,14 @@ Assets/
 4. 将 `UIHolder` 挂到面板根节点，在 Inspector 里按 `Objs_X` / `Evts_X` 绑定子对象与交互事件。
 5. 运行后，`UIHolder` 会向 `UILinker` 注册并由 `UIHub` 创建对应 Binder；交互事件通过 `UILinker` 转发给 `UIHandler`，关闭时依次释放列表项、子项、3D 模型和 Binder 资源。
 
-核心命名空间已经统一在 `Dougong` 下：
+核心命名空间统一在 `DougongUI` 下，不再保留多余的 `Module.UI` 层级：
 
-- `Dougong.Module.UI`
-- `Dougong.Module.UI.Com`
-- `Dougong.Module.UI.HUDText`
-- `Dougong.Module.UI.HudAction`
-- `Dougong.Business.UI`
-- `Dougong.Util` / `Dougong.Util.Notify` / `Dougong.Util.Log`
+- `DougongUI`：核心运行时与入口
+- `DougongUI.Com`：交互组件与列表
+- `DougongUI.HUDText` / `DougongUI.HudAction`：HUD 文本与动作
+- `DougongUI.Business`：示例业务与模板命名空间
+- `DougongUI.Util` / `DougongUI.Util.Notify` / `DougongUI.Util.Log`：工具与事件广播
+- `DougongUI.Module.Asset` / `DougongUI.Module.Cameras`：资源与相机模块
 
 ## 社区版与维护
 
@@ -104,4 +104,4 @@ Assets/
 - `Assets/Plugins/3rd/WebView/` 来自 unity-webview 项目，遵循其独立的 zlib 风格许可，Copyright (C) 2011 Keijiro Takahashi、Copyright (C) 2012 GREE, Inc.；完整声明见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
 - Unity Engine、UGUI、TextMeshPro 等 Unity 官方包不包含在本仓库代码中，遵循 Unity 自身条款。
 
-历史说明：本工程早期名为 `LowoUN-UI`，自 2026 年起更名为 **Dougong UI / 斗拱 UI**，以区别于 LowoUN 游戏框架中的基础 UI 模块。
+历史说明：本工程早期名为 `LowoUN-UI`，自 2026 年起更名为 **DougongUI / 斗拱 UI**，以区别于 LowoUN 游戏框架中的基础 UI 模块。

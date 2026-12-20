@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	public static class UIAnimPlayer {
 		public static void PlayAutoAnim (GameObject obj, AnimationClip animClip) {
 			MakeSureAnimClipExist (obj, animClip);
@@ -12,7 +12,7 @@ namespace Dougong.Module.UI {
 
 		public static void Play (GameObject obj, AnimationClip animClip) {
 			if (animClip == null) {
-				Debug.LogWarning ("====== Dougong UI ===> Don't forget to add on a animation clip.");
+				Debug.LogWarning ("====== DougongUI ===> Don't forget to add on a animation clip.");
 			} else {
 				MakeSureAnimClipExist (obj, animClip);
 				PlayAnim (obj, animClip);
@@ -21,7 +21,7 @@ namespace Dougong.Module.UI {
 
 		public static void StopAtFirstFrame (GameObject obj, AnimationClip animClip) {
 			if (animClip == null) {
-				Debug.LogWarning ("====== Dougong UI ===> Don't forget to add on a animation clip.");
+				Debug.LogWarning ("====== DougongUI ===> Don't forget to add on a animation clip.");
 			} else {
 				MakeSureAnimClipExist (obj, animClip);
 				StopAtFirstAnimFrame (obj, animClip);
@@ -30,7 +30,7 @@ namespace Dougong.Module.UI {
 
 		public static void StopAtLastFrame (GameObject obj, AnimationClip animClip) {
 			if (animClip == null) {
-				Debug.LogWarning ("====== Dougong UI ===> Don't forget to add on a animation clip.");
+				Debug.LogWarning ("====== DougongUI ===> Don't forget to add on a animation clip.");
 			} else {
 				MakeSureAnimClipExist (obj, animClip);
 				StopAtLastAnimFrame (obj, animClip);
@@ -75,7 +75,7 @@ namespace Dougong.Module.UI {
 
 		public static void Stop (GameObject obj, AnimationClip animClip) {
 			if (animClip == null) {
-				Debug.LogWarning ("====== Dougong UI ===> Don't forget to add on a animation clip.");
+				Debug.LogWarning ("====== DougongUI ===> Don't forget to add on a animation clip.");
 			} else {
 				MakeSureAnimClipExist (obj, animClip);
 				StopAnim (obj, animClip);

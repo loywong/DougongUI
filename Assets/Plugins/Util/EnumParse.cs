@@ -1,4 +1,4 @@
-﻿namespace Dougong.Util {
+﻿namespace DougongUI.Util {
 	public static class EnumParse {
 		public static int GetEnumID (string name, System.Type e) {
 			foreach (int intValue in System.Enum.GetValues (e)) {

@@ -1,4 +1,4 @@
-﻿namespace Dougong.Util {
+﻿namespace DougongUI.Util {
 	public interface IEfx {
 		void Play ();
 	}

@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace Dougong.Util.Notify {
+namespace DougongUI.Util.Notify {
     public static class NotifyMgr {
         #region add listener
         public static void AddListener (string eventType, Action callback) {

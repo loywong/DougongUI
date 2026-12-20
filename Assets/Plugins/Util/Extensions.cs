@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
 
-namespace Dougong.Util {
+namespace DougongUI.Util {
 	public static class Extensions {
 		public static int ShowInt (this float f) {
 			return Mathf.RoundToInt (f);
@@ -18,7 +18,7 @@ namespace Dougong.Util {
 		public static TValue Val<TKey, TValue> (this Dictionary<TKey, TValue> dict, TKey key, TValue defaultValue = default (TValue)) {
 			//		#if UNITY_EDITOR
 			//		if (!dict.ContainsKey (key)) {
-			//			Debug.Log (string.Format("====== Dougong ===> Dict[Get] can't find value by key type:{0}, id{1}", key.GetType().ToString(), key.ToString()));
+			//			Debug.Log (string.Format("====== DougongUI ===> Dict[Get] can't find value by key type:{0}, id{1}", key.GetType().ToString(), key.ToString()));
 			//		}
 			//		#endif
 
@@ -29,7 +29,7 @@ namespace Dougong.Util {
 			if (!dict.ContainsKey (key)) {
 
 				//			#if UNITY_EDITOR
-				//			Debug.Log (string.Format ("====== Dougong ===> Dict[Remove] can't find value by key type:{0}, id{1}", key.GetType().ToString(), key.ToString()));
+				//			Debug.Log (string.Format ("====== DougongUI ===> Dict[Remove] can't find value by key type:{0}, id{1}", key.GetType().ToString(), key.ToString()));
 				//			#endif
 
 				return false;

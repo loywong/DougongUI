@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	public enum UIStateType {
 		None = 0,
 		ValueChange = 1,

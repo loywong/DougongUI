@@ -1,14 +1,14 @@
 ﻿#pragma warning disable 0649//ignore default value null
-using Dougong.Util.Notify;
+using DougongUI.Util.Notify;
 using UnityEngine;
 
-namespace Dougong.Module.UI.HUDText {
+namespace DougongUI.HUDText {
     public class UIHudText_Bubble : MonoBehaviour {
         private static UIHudText_Bubble _instance = null;
         public static UIHudText_Bubble instance {
             get {
                 if (_instance == null)
-                    Debug.LogError ("====== Dougong UI ===> no ui hud text util found !");
+                    Debug.LogError ("====== DougongUI ===> no ui hud text util found !");
 
                 return _instance;
             }
@@ -35,8 +35,8 @@ namespace Dougong.Module.UI.HUDText {
         }
 
         public Vector2 GetScreenPos (Vector3 v3) {
-            if (Dougong.Module.Cameras.Module_Camera.instance.GetCurCamera () != null) {
-                Vector3 screenPoint = Dougong.Module.Cameras.Module_Camera.instance.GetCurCamera ().WorldToScreenPoint (v3);
+            if (DougongUI.Module.Cameras.Module_Camera.instance.GetCurCamera () != null) {
+                Vector3 screenPoint = DougongUI.Module.Cameras.Module_Camera.instance.GetCurCamera ().WorldToScreenPoint (v3);
                 return new Vector2 (screenPoint.x, screenPoint.y) * UIAdaptScreen.instance.GetScaleValue ();
             }
 
@@ -76,7 +76,7 @@ namespace Dougong.Module.UI.HUDText {
 
         private Vector2 GetPopTxtPos (Vector3 goPos) { //, int value
             Vector3 newPos = goPos; // + Vector3.up * _ModelHeight + Vector3.up * _CorrectY;
-            Vector3 screenPoint = Dougong.Module.Cameras.Module_Camera.instance.GetCurCamera ().WorldToScreenPoint (newPos);
+            Vector3 screenPoint = DougongUI.Module.Cameras.Module_Camera.instance.GetCurCamera ().WorldToScreenPoint (newPos);
             Vector2 uiPos = new Vector2 (screenPoint.x, screenPoint.y) * UIAdaptScreen.instance.GetScaleValue ();
 
             return uiPos;
@@ -106,7 +106,7 @@ namespace Dougong.Module.UI.HUDText {
                 go.transform.SetParent (_root_Bubble.transform);
                 go.transform.localScale = Vector3.one;
             } else
-                Debug.LogError ("====== Dougong UI ===> bubble ui need a ui specify root!");
+                Debug.LogError ("====== DougongUI ===> bubble ui need a ui specify root!");
 
             return go;
         }

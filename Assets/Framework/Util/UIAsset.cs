@@ -1,13 +1,13 @@
 ﻿#pragma warning disable 0649//ignore default value null
 using System.Collections.Generic;
 using System.Linq;
-using Dougong.Business.UI;
-using Dougong.Module.Asset;
-using Dougong.Util;
+using DougongUI.Business;
+using DougongUI.Module.Asset;
+using DougongUI.Util;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	public enum Enum_UIAsset {
 		None = -1,
 		Son, //include: 1/item, 2/son item, 3/son general
@@ -115,7 +115,7 @@ namespace Dougong.Module.UI {
 		public static UIAsset instance {
 			get {
 				if (_instance == null) {
-					Debug.LogError ("====== Dougong UI ===> no UIAsset found !");
+					Debug.LogError ("====== DougongUI ===> no UIAsset found !");
 				}
 				return _instance;
 			}
@@ -181,7 +181,7 @@ namespace Dougong.Module.UI {
 				img.sprite = sprite;
 
 				startTime = (double) Time.time - startTime;
-				Debug.Log ("====== Dougong UI ===> WWW加载图片用时:" + startTime);
+				Debug.Log ("====== DougongUI ===> WWW加载图片用时:" + startTime);
 
 				//清理游离资源
 				yield return new WaitForSeconds (0.01f);

@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace Dougong.Util.Log {
+namespace DougongUI.Util.Log {
 	public class Exceptions {
 
 		static public BroadcastException CreateBroadcastSignatureException (string eventType) {

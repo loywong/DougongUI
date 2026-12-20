@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	public class UIAnimMoveTrigger : MonoBehaviour {
 		public bool trigger = false;
 		void Update () {

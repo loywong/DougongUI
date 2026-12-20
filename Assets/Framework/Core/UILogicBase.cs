@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
-using Dougong.Util;
-using Dougong.Business.UI;
+using DougongUI.Util;
+using DougongUI.Business;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	public abstract class UILogicBase : IRestart {
 		protected Dictionary<int, List<int>> scenePreloadPanels = new Dictionary<int, List<int>> ();
 		protected Dictionary<int, List<int>> sceneDefaultPanels = new Dictionary<int, List<int>> ();

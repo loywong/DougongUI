@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
 
-namespace Dougong.Module.UI.Com {
+namespace DougongUI.Com {
 	[RequireComponent (typeof (InputField))]
 	public class UIIpt : UIActionBase {
 		public enum Ipt_EvtTyp {

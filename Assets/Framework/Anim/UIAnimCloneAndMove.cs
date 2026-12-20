@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	public class UIAnimMoveBag {
 		public static UIAnimCloneAndMove _instance = null;
 		public static void Play (RectTransform rt) {

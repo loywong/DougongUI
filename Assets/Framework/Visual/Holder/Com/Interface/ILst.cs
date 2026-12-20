@@ -1,6 +1,6 @@
 ﻿using System.Collections.Generic;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	public interface ILst {
 		List<int> SetItemList<T> (List<T> itemList);
 		void SetItemFocused (int idx);

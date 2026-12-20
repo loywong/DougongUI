@@ -1,7 +1,7 @@
-﻿using Dougong.Module.UI;
-using Dougong.Util.Notify;
+﻿using DougongUI;
+using DougongUI.Util.Notify;
 
-namespace Dougong.Business.UI {
+namespace DougongUI.Business {
     using HolderObjs = UIHandler.Objs_Login;
 
     public class UIBinderLogin : UIBinder {

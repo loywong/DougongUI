@@ -3,10 +3,10 @@ using UnityEngine.UI;
 using UnityEditor;
 using System.Collections.Generic;
 using System.Reflection;
-using Dougong.Business.UI;
-using Dougong.Util;
+using DougongUI.Business;
+using DougongUI.Util;
 
-namespace Dougong.Module.UI.Com {
+namespace DougongUI.Com {
     [CustomEditor(typeof(UIList))]
 	public class Editor_UICom_Lst : Editor {
 		//Layout ///////////////////////////////////////////////////////////////
@@ -220,7 +220,7 @@ namespace Dougong.Module.UI.Com {
 				//EditorGUILayout.PropertyField(isStillShow);
 
 
-				//TODO [Dougong UI]: arrange items for the static list
+				//TODO [DougongUI]: arrange items for the static list
 //				EditorGUILayout.PropertyField(isArrange4Static);
 //				if(isArrange4Static.boolValue) {
 //					GUILayout.BeginVertical("box");

@@ -1,13 +1,13 @@
 ﻿#pragma warning disable 0649//ignore default value null
 using System.Collections.Generic;
 using System.Linq;
-using Dougong.Business.UI;
-using Dougong.Module.UI.Com;
-using Dougong.Util;
+using DougongUI.Business;
+using DougongUI.Com;
+using DougongUI.Util;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	public class UIHolder : MonoBehaviour {
 		public System.Action<UIHolder, UIStateType> onStateAnimComplete;
 		public System.Action<UIPanelType, int, object[]> onInvokeHandler;
@@ -137,7 +137,7 @@ namespace Dougong.Module.UI {
 				_binder = binder;
 			else {
 #if UNITY_EDITOR
-				Debug.LogWarning ("====== Dougong UI ===> no binder instance created for current holder type: " + typeID.ToString ());
+				Debug.LogWarning ("====== DougongUI ===> no binder instance created for current holder type: " + typeID.ToString ());
 #endif
 			}
 		}
@@ -169,7 +169,7 @@ namespace Dougong.Module.UI {
 				}
 
 				if (objDict.ContainsKey (id))
-					Debug.LogError ("====== Dougong UI ===> holder object ID has existed: " + id);
+					Debug.LogError ("====== DougongUI ===> holder object ID has existed: " + id);
 				else
 					objDict.Add (id, obj.obj);
 			}
@@ -339,7 +339,7 @@ namespace Dougong.Module.UI {
 				}
 			}
 
-			//Debug.LogWarning("====== Dougong UI ===> no game object set to the serialized variable!");
+			//Debug.LogWarning("====== DougongUI ===> no game object set to the serialized variable!");
 			return false;
 		}
 
@@ -363,7 +363,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<Text> () != null)
 					go.GetComponent<Text> ().text = textValue;
 				else
-					Debug.LogWarning (string.Format ("====== Dougong UI ===>[func: SetText] holder type:{0} / objID:{1} / val:{2}, no a text type component!!!", typeID.ToString (), uiObjectID, textValue));
+					Debug.LogWarning (string.Format ("====== DougongUI ===>[func: SetText] holder type:{0} / objID:{1} / val:{2}, no a text type component!!!", typeID.ToString (), uiObjectID, textValue));
 			});
 		}
 
@@ -379,7 +379,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<Text> () != null)
 					go.GetComponent<Text> ().alignment = align;
 				else
-					Debug.LogWarning (string.Format ("====== Dougong UI ===>[func: SetTextAlign] holder type:{0} / objID:{1} / val:{2}, no a text type component!!!", typeID.ToString (), uiObjectID, align.ToString ()));
+					Debug.LogWarning (string.Format ("====== DougongUI ===>[func: SetTextAlign] holder type:{0} / objID:{1} / val:{2}, no a text type component!!!", typeID.ToString (), uiObjectID, align.ToString ()));
 			});
 		}
 
@@ -390,7 +390,7 @@ namespace Dougong.Module.UI {
 						go.SetActive (false);
 
 						//#if UNITY_EDITOR
-						//Debug.LogWarning("====== Dougong UI ===> mistake image name: empty or null/ holder:  " + insID + "/ objID: " + uiObjectID);
+						//Debug.LogWarning("====== DougongUI ===> mistake image name: empty or null/ holder:  " + insID + "/ objID: " + uiObjectID);
 						//#endif
 					} else {
 						if (isWeb) {
@@ -411,8 +411,8 @@ namespace Dougong.Module.UI {
 						}
 					}
 				} else {
-					//Debug.LogError("====== Dougong UI ===> No Image component found: " + insID + "/ objID: " + uiObjectID);
-					Debug.LogWarning (string.Format ("====== Dougong UI ===>[func: SetImg] holder type:{0} / objID:{1} / val:{2}, No a image type component!!!", typeID.ToString (), uiObjectID, isWeb.ToString ()));
+					//Debug.LogError("====== DougongUI ===> No Image component found: " + insID + "/ objID: " + uiObjectID);
+					Debug.LogWarning (string.Format ("====== DougongUI ===>[func: SetImg] holder type:{0} / objID:{1} / val:{2}, No a image type component!!!", typeID.ToString (), uiObjectID, isWeb.ToString ()));
 				}
 			});
 		}
@@ -652,7 +652,7 @@ namespace Dougong.Module.UI {
 			return SafeObjSet (uiObjectID, (GameObject go) => {
 				Graphic g = go.GetComponent<Graphic> ();
 				if (g == null)
-					Debug.LogWarning ("====== Dougong UI ===> No graphic ui component attached!");
+					Debug.LogWarning ("====== DougongUI ===> No graphic ui component attached!");
 				else {
 					g.color = uiColor;
 				}
@@ -669,13 +669,13 @@ namespace Dougong.Module.UI {
 					chara3D = r.SetInfo (data, assetName);
 				} else {
 					if (go.GetComponent<RawImage> () == null)
-						Debug.LogWarning ("====== Dougong UI ===> No RawImage ui component attached on panel: " + uiObjectID + " / obj id: " + uiObjectID);
+						Debug.LogWarning ("====== DougongUI ===> No RawImage ui component attached on panel: " + uiObjectID + " / obj id: " + uiObjectID);
 					else {
 						RawImage img = go.GetComponent<RawImage> ();
 						RenderTexture m_Texture = CreateTexture (img.GetComponent<RectTransform> ().sizeDelta);
 						img.texture = m_Texture;
 
-						chara3D = Dougong.Module.Asset.Module_Asset.instance.LoadModel (assetName);
+						chara3D = DougongUI.Module.Asset.Module_Asset.instance.LoadModel (assetName);
 						//CharacterStage chara = chara3D.GetComponent<CharacterStage>();
 						//if(chara != null)
 						//	chara.CreateModel (data as Character, m_Texture);
@@ -698,13 +698,13 @@ namespace Dougong.Module.UI {
 					chara3D = r.SetInfo (typid, assetName);
 				} else {
 					if (go.GetComponent<RawImage> () == null)
-						Debug.LogWarning ("====== Dougong UI ===> No RawImage ui component attached on panel: " + uiObjectID + " / obj id: " + uiObjectID);
+						Debug.LogWarning ("====== DougongUI ===> No RawImage ui component attached on panel: " + uiObjectID + " / obj id: " + uiObjectID);
 					else {
 						RawImage img = go.GetComponent<RawImage> ();
 						RenderTexture m_Texture = CreateTexture (img.GetComponent<RectTransform> ().sizeDelta);
 						img.texture = m_Texture;
 
-						chara3D = Dougong.Module.Asset.Module_Asset.instance.LoadModel (assetName);
+						chara3D = DougongUI.Module.Asset.Module_Asset.instance.LoadModel (assetName);
 						//CharacterStage chara = chara3D.GetComponent<CharacterStage>();
 						//if(chara != null)
 						//	chara.CreateModel (typid, m_Texture);
@@ -733,7 +733,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<UITogl> () != null)
 					go.GetComponent<UITogl> ().SetSelectState (isTriggle);
 				else
-					Debug.LogWarning ("====== Dougong UI ===> No UICheckBox component attached!");
+					Debug.LogWarning ("====== DougongUI ===> No UICheckBox component attached!");
 			});
 		}
 
@@ -742,7 +742,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<IGroup> () != null)
 					go.GetComponent<IGroup> ().SetSelectIdx (selectIdx);
 				else
-					Debug.LogWarning ("====== Dougong UI ===> No UITabGroup component attached!");
+					Debug.LogWarning ("====== DougongUI ===> No UITabGroup component attached!");
 			});
 		}
 
@@ -751,7 +751,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<UIGroup> () != null)
 					go.GetComponent<UIGroup> ().SetNames (names);
 				else
-					Debug.LogWarning ("====== Dougong UI ===> No UITabGroup component attached!");
+					Debug.LogWarning ("====== DougongUI ===> No UITabGroup component attached!");
 			});
 		}
 
@@ -760,7 +760,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<IName> () != null)
 					go.GetComponent<IName> ().SetName (name);
 				else
-					Debug.LogWarning ("====== Dougong UI ===> this component doesn't implement IName interface: " + go.name);
+					Debug.LogWarning ("====== DougongUI ===> this component doesn't implement IName interface: " + go.name);
 			});
 		}
 
@@ -770,14 +770,14 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<IProgress> () != null)
 					go.GetComponent<IProgress> ().SetValue (currentValue, maxValue);
 				else
-					Debug.LogWarning ("====== Dougong UI ===> No ProcessBar component attached!");
+					Debug.LogWarning ("====== DougongUI ===> No ProcessBar component attached!");
 			});
 		}
 
 		public bool SetImoji (int uiObjectID, string texture) {
 			return SafeObjSet (uiObjectID, (GameObject go) => {
 				if (go.GetComponent<Image> () == null)
-					Debug.LogWarning ("====== Dougong UI ===> No imoji image component: " + go.name);
+					Debug.LogWarning ("====== DougongUI ===> No imoji image component: " + go.name);
 				else {
 					if (!string.IsNullOrEmpty (texture)) {
 						SetStateEff (uiObjectID, UIStateType.Show);
@@ -786,16 +786,16 @@ namespace Dougong.Module.UI {
 						if (s != null)
 							go.GetComponent<Image> ().overrideSprite = s;
 						else
-							Debug.LogError ("====== Dougong UI ===> No imoji texture found: " + go.name + "/ texture : " + texture);
+							Debug.LogError ("====== DougongUI ===> No imoji texture found: " + go.name + "/ texture : " + texture);
 
-						//						Texture2D t = Dougong.Module.Asset.Module_Asset.instance.LoadTexture(texture) as Texture2D;
+						//						Texture2D t = DougongUI.Module.Asset.Module_Asset.instance.LoadTexture(texture) as Texture2D;
 						//						if(t != null){
 						//							Material mat = new Material(Resources.Load("UIFrameAnim") as Shader);
 						//							mat.SetTexture("Texture", t);
 						//							go.GetComponent<Image>().material = mat;//.SetTexture("Texture", t);
 						//						}
 						//						else
-						//							Debug.LogError("====== Dougong UI ===> No imoji texture found: " + go.name + "/ texture : " + texture);
+						//							Debug.LogError("====== DougongUI ===> No imoji texture found: " + go.name + "/ texture : " + texture);
 					} else {
 						SetStateEff (uiObjectID, UIStateType.Hide);
 					}
@@ -809,7 +809,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<UISlider> () != null)
 					go.GetComponent<UISlider> ().SetValue (percent);
 				else
-					Debug.LogWarning ("====== Dougong UI ===> No UISlider component attached!");
+					Debug.LogWarning ("====== DougongUI ===> No UISlider component attached!");
 			});
 		}
 
@@ -818,7 +818,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<UISlider> () != null)
 					go.GetComponent<UISlider> ().SetMaxAndMinValue (Max, Min);
 				else
-					Debug.LogWarning ("====== Dougong UI ===> No UISlider component attached!");
+					Debug.LogWarning ("====== DougongUI ===> No UISlider component attached!");
 			});
 		}
 
@@ -827,7 +827,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<UIIpt> () != null)
 					go.GetComponent<UIIpt> ().SetValue (stringValue);
 				else
-					Debug.LogWarning ("====== Dougong UI ===> No UIInputField component attached!");
+					Debug.LogWarning ("====== DougongUI ===> No UIInputField component attached!");
 			});
 		}
 
@@ -836,7 +836,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<UIIpt> () != null)
 					go.GetComponent<UIIpt> ().SetLimit (limit);
 				else
-					Debug.LogWarning ("====== Dougong UI ===> No UIInputField component attached!");
+					Debug.LogWarning ("====== DougongUI ===> No UIInputField component attached!");
 			});
 		}
 
@@ -847,7 +847,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<UISonItem> () != null)
 					sonHolderInsID = go.GetComponent<UISonItem> ().SetItem (itemInfo);
 				else
-					Debug.LogWarning ("====== Dougong UI ===> No UI son item type con component attached!");
+					Debug.LogWarning ("====== DougongUI ===> No UI son item type con component attached!");
 			});
 
 			return sonHolderInsID;
@@ -861,7 +861,7 @@ namespace Dougong.Module.UI {
 					go.GetComponent<ILst> ().SetObjidOnHolder (uiObjectID);
 					lstIds = go.GetComponent<ILst> ().SetItemList (listInfo);
 				} else
-					Debug.LogWarning ("====== Dougong UI ===> No UIListGeneral component attached!");
+					Debug.LogWarning ("====== DougongUI ===> No UIListGeneral component attached!");
 			});
 
 			return lstIds;
@@ -872,7 +872,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<UILoopRoll> () != null) {
 					go.GetComponent<UILoopRoll> ().SetInfo (listInfo);
 				} else
-					Debug.LogWarning ("====== Dougong UI ===> No UIListGeneral component attached!");
+					Debug.LogWarning ("====== DougongUI ===> No UIListGeneral component attached!");
 			});
 		}
 
@@ -883,7 +883,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<ILst> () != null)
 					objects = go.GetComponent<UIList> ().GetPosList ();
 				else
-					Debug.LogWarning ("====== Dougong UI ===> No UIListGeneral component attached!");
+					Debug.LogWarning ("====== DougongUI ===> No UIListGeneral component attached!");
 			});
 
 			return objects;
@@ -896,7 +896,7 @@ namespace Dougong.Module.UI {
 		//					go.GetComponent<UILst_Fold>().SetItemFold(idx, isFold);
 		//				}
 		//				else {
-		//					Debug.LogWarning("====== Dougong UI ===> UIListGeneral component attached!");
+		//					Debug.LogWarning("====== DougongUI ===> UIListGeneral component attached!");
 		//				}
 		//			});
 		//		}
@@ -906,7 +906,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<ILst> () != null)
 					go.GetComponent<ILst> ().SetItemFocused (idx);
 				else
-					Debug.LogWarning ("====== Dougong UI ===> UIListGeneral component attached!");
+					Debug.LogWarning ("====== DougongUI ===> UIListGeneral component attached!");
 			});
 		}
 
@@ -915,7 +915,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<UIList> () != null)
 					go.GetComponent<UIList> ().CheckToSetCon (vec);
 				else
-					Debug.LogWarning ("====== Dougong UI ===> UIListGeneral component attached!");
+					Debug.LogWarning ("====== DougongUI ===> UIListGeneral component attached!");
 			});
 		}
 
@@ -925,7 +925,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<UIList> () != null)
 					posObjects = go.GetComponent<UIList> ().GetPosList ();
 				else
-					Debug.LogWarning ("====== Dougong UI ===> UIListGeneral component attached!");
+					Debug.LogWarning ("====== DougongUI ===> UIListGeneral component attached!");
 			});
 
 			return posObjects;
@@ -956,7 +956,7 @@ namespace Dougong.Module.UI {
 				if (ep != null)
 					ep.Play ();
 				else
-					Debug.LogError ("====== Dougong UI ===> No IEffect object found! on panel: " + typeID.ToString () + "/ uiObjectID: " + uiObjectID);
+					Debug.LogError ("====== DougongUI ===> No IEffect object found! on panel: " + typeID.ToString () + "/ uiObjectID: " + uiObjectID);
 			});
 		}
 
@@ -966,7 +966,7 @@ namespace Dougong.Module.UI {
 		//					if(go.GetComponent<UIEventAnimator>() != null)
 		//						go.GetComponent<UIEventAnimator>().Play(eventAnimType);
 		//					else
-		//						Debug.LogWarning("====== Dougong UI ===> No UIEventAnimator component attached!");
+		//						Debug.LogWarning("====== DougongUI ===> No UIEventAnimator component attached!");
 		//				}
 		//			});
 		//		}
@@ -977,7 +977,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<UILocker> () != null)
 					go.GetComponent<UILocker> ().SetLock (isLock);
 				else
-					Debug.LogWarning ("====== Dougong UI ===> No UIEventAnimator component attached!");
+					Debug.LogWarning ("====== DougongUI ===> No UIEventAnimator component attached!");
 				//}
 			});
 		}
@@ -988,7 +988,7 @@ namespace Dougong.Module.UI {
 				if (go.GetComponent<UILocker> () != null)
 					go.GetComponent<UILocker> ().SetLockTyp (mask_type);
 				else
-					Debug.LogWarning ("====== Dougong UI ===> No UIEventAnimator component attached!");
+					Debug.LogWarning ("====== DougongUI ===> No UIEventAnimator component attached!");
 				//}
 			});
 		}

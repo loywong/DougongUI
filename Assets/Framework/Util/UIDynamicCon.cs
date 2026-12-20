@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	public class UIDynamicCon : MonoBehaviour, IDynamicSize {
 		[SerializeField]
 		private GameObject con;
@@ -19,7 +19,7 @@ namespace Dougong.Module.UI {
 
 		void Awake () {
 			if (con == null)
-				Debug.LogError ("====== Dougong UI ===> no container set onto the UIDynamicTxt!");
+				Debug.LogError ("====== DougongUI ===> no container set onto the UIDynamicTxt!");
 			else
 				conRT = con.transform.GetComponent<RectTransform> ();
 		}

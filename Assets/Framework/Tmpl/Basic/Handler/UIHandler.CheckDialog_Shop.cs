@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
-using Dougong.Module.UI;
+using DougongUI;
 
-namespace Dougong.Business.UI {
+namespace DougongUI.Business {
     public partial class UIHandler {
         public enum Objs_CheckDialog_Shop {
             None,

@@ -1,15 +1,15 @@
 ﻿using System.Collections.Generic;
-using Dougong.Business.UI;
+using DougongUI.Business;
 using UnityEngine;
 
-namespace Dougong.Module.UI.HUDText {
+namespace DougongUI.HUDText {
 	[ExecuteInEditMode]
 	public class UIHudText_Notify_CacheOne : MonoBehaviour {
 		private static UIHudText_Notify_CacheOne _instance = null;
 		public static UIHudText_Notify_CacheOne instance {
 			get {
 				if (_instance == null)
-					Debug.LogError ("====== Dougong UI ===> no UIHudText_CacheOne ins found !");
+					Debug.LogError ("====== DougongUI ===> no UIHudText_CacheOne ins found !");
 
 				return _instance;
 			}

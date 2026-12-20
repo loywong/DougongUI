@@ -1,15 +1,15 @@
 ﻿using System.Collections.Generic;
-using Dougong.Util;
-using Dougong.Util.Notify;
+using DougongUI.Util;
+using DougongUI.Util.Notify;
 using UnityEngine;
 
-namespace Dougong.Module.UI.HUDText {
+namespace DougongUI.HUDText {
 	public class UIHudText_Damage : MonoBehaviour {
 		private static UIHudText_Damage _instance;
 		public static UIHudText_Damage instance {
 			get {
 				if (_instance == null)
-					Debug.LogError ("====== Dougong UI ===> UIHudText_Damage has not been initialized!");
+					Debug.LogError ("====== DougongUI ===> UIHudText_Damage has not been initialized!");
 
 				return _instance;
 			}

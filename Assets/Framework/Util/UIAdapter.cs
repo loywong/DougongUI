@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	[ExecuteInEditMode]
 	public class UIAdapter : MonoBehaviour {
 

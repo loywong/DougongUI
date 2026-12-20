@@ -1,10 +1,10 @@
 ﻿#pragma warning disable 0649//ignore default value null
-using Dougong.Util.Notify;
+using DougongUI.Util.Notify;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-namespace Dougong.Module.UI.Com {
+namespace DougongUI.Com {
 	[RequireComponent (typeof (RawImage))]
 	public class UIRImg : MonoBehaviour {
 		[SerializeField]
@@ -79,7 +79,7 @@ namespace Dougong.Module.UI.Com {
 			RenderTexture m_Texture = CreateTexture (img.GetComponent<RectTransform> ().sizeDelta);
 			img.texture = m_Texture;
 
-			chara3D = Dougong.Module.Asset.Module_Asset.instance.LoadModel (assetName);
+			chara3D = DougongUI.Module.Asset.Module_Asset.instance.LoadModel (assetName);
 			IUI3DModel chara = chara3D.GetComponent<IUI3DModel> ();
 			if (chara != null)
 				chara.CreateModel (data, m_Texture);
@@ -97,7 +97,7 @@ namespace Dougong.Module.UI.Com {
 			RenderTexture m_Texture = CreateTexture (img.GetComponent<RectTransform> ().sizeDelta);
 			img.texture = m_Texture;
 
-			chara3D = Dougong.Module.Asset.Module_Asset.instance.LoadModel (assetName);
+			chara3D = DougongUI.Module.Asset.Module_Asset.instance.LoadModel (assetName);
 			IUI3DModel chara = chara3D.GetComponent<IUI3DModel> ();
 			if (chara != null)
 				chara.CreateModelByID (typid, m_Texture);

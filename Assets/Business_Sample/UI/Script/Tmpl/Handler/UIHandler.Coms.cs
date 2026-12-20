@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
-using Dougong.Module.UI;
-using Dougong.Module.UI.Com;
+using DougongUI;
+using DougongUI.Com;
 
-namespace Dougong.Business.UI {
+namespace DougongUI.Business {
 	public partial class UIHandler {
 		public enum Objs_Coms {
 			None,

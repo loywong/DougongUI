@@ -1,11 +1,11 @@
 ﻿#pragma warning disable 0649//ignore default value null
 using System.Collections.Generic;
-using Dougong.Util;
-using Dougong.Util.Notify;
+using DougongUI.Util;
+using DougongUI.Util.Notify;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Dougong.Module.UI.Com {
+namespace DougongUI.Com {
 	public enum Btn_LayoutTyp {
 		None,
 		Normal,
@@ -305,7 +305,7 @@ namespace Dougong.Module.UI.Com {
 			if (btnName != null) {
 				btnName.text = name;
 			} else {
-				Debug.LogWarning ("====== Dougong UI ===> No button's name text component attached: " + btnObj.name);
+				Debug.LogWarning ("====== DougongUI ===> No button's name text component attached: " + btnObj.name);
 			}
 		}
 	}

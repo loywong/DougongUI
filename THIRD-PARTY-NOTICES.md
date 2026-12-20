@@ -40,7 +40,7 @@ freely, subject to the following restrictions:
 说明：
 
 - 上述组件在仓库中保留其原始版权与许可声明。
-- 本项目中的 WebView 组件仅作为独立第三方集成提供，不属于 Dougong UI 核心代码，也不在 MIT License 覆盖范围内。
+- 本项目中的 WebView 组件仅作为独立第三方集成提供，不属于 DougongUI 核心代码，也不在 MIT License 覆盖范围内。
 - 如需分发包含该组件的构建产物，请同时遵守上述许可条款。
 
 ## Unity Engine 与 Unity 官方包

@@ -1,8 +1,8 @@
-﻿namespace Dougong.Util.Log {
+﻿namespace DougongUI.Util.Log {
 	public static class Format {
-		private static readonly string ui = "====== Dougong UI ===> ";
-		private static readonly string module = "====== Dougong / Module / ";
-		private static readonly string util = "====== Dougong / Util";
+		private static readonly string ui = "====== DougongUI ===> ";
+		private static readonly string module = "====== DougongUI / Module / ";
+		private static readonly string util = "====== DougongUI / Util";
 
 		public static string UI () {
 			return ui;

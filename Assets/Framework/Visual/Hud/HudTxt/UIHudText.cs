@@ -2,13 +2,13 @@
 using System.Text;
 using UnityEngine;
 
-namespace Dougong.Module.UI.HUDText {
+namespace DougongUI.HUDText {
 	public class UIHudText : MonoBehaviour {
 		private static UIHudText _instance = null;
 		public static UIHudText instance {
 			get {
 				if (_instance == null)
-					Debug.LogError ("====== Dougong UI ===> no ui hud text util found !");
+					Debug.LogError ("====== DougongUI ===> no ui hud text util found !");
 
 				return _instance;
 			}
@@ -39,8 +39,8 @@ namespace Dougong.Module.UI.HUDText {
 		}
 
 		public Vector2 GetScreenPos (Vector3 v3) {
-			if (Dougong.Module.Cameras.Module_Camera.instance.GetCurCamera () != null) {
-				Vector3 screenPoint = Dougong.Module.Cameras.Module_Camera.instance.GetCurCamera ().WorldToScreenPoint (v3);
+			if (DougongUI.Module.Cameras.Module_Camera.instance.GetCurCamera () != null) {
+				Vector3 screenPoint = DougongUI.Module.Cameras.Module_Camera.instance.GetCurCamera ().WorldToScreenPoint (v3);
 				return new Vector2 (screenPoint.x, screenPoint.y) * UIAdaptScreen.instance.GetScaleValue ();
 			}
 
@@ -94,7 +94,7 @@ namespace Dougong.Module.UI.HUDText {
 
 		private GameObject CreateHPEff (Vector2 pos, string asset) //, int val, int harmLev, bool isEnemy, 
 		{
-			//GameObject tConObj = Dougong.Module.Asset.Module_Asset.instance.LoadPanel(asset) as GameObject;
+			//GameObject tConObj = DougongUI.Module.Asset.Module_Asset.instance.LoadPanel(asset) as GameObject;
 			//tConObj.transform.SetParent(GameHierarchy.instance.rootUI.transform, false);
 			GameObject go = UIAsset.instance.LoadPanelByName (asset, Enum_UIAsset.Hud) as GameObject;
 			go.transform.SetParent (_root_HP.transform);
@@ -169,7 +169,7 @@ namespace Dougong.Module.UI.HUDText {
 
 		private Vector2 GetPopTxtPos (Vector3 goPos) { //, int value
 			Vector3 newPos = goPos; // + Vector3.up * _ModelHeight + Vector3.up * _CorrectY;
-			Vector3 screenPoint = Dougong.Module.Cameras.Module_Camera.instance.GetCurCamera ().WorldToScreenPoint (newPos);
+			Vector3 screenPoint = DougongUI.Module.Cameras.Module_Camera.instance.GetCurCamera ().WorldToScreenPoint (newPos);
 			Vector2 uiPos = new Vector2 (screenPoint.x, screenPoint.y) * UIAdaptScreen.instance.GetScaleValue ();
 
 			return uiPos;
@@ -229,7 +229,7 @@ namespace Dougong.Module.UI.HUDText {
 		//		go.transform.localScale = Vector3.one;
 		//	}
 		//	else
-		//		Debug.LogError ("====== Dougong UI ===> bubble ui need a ui specify root!");
+		//		Debug.LogError ("====== DougongUI ===> bubble ui need a ui specify root!");
 
 		//	return go;
 		//}

@@ -1,9 +1,9 @@
 ﻿using System.Collections.Generic;
-using Dougong.Module.UI;
-using Dougong.Module.UI.Com;
+using DougongUI;
+using DougongUI.Com;
 using UnityEngine;
 
-namespace Dougong.Business.UI {
+namespace DougongUI.Business {
 	using HolderObjs = UIHandler.Objs_Coms;
 
 	public class UIBinderComs : UIBinder {

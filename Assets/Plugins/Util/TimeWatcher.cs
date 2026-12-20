@@ -1,16 +1,16 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Timers;
-using Dougong.Util.Log;
+using DougongUI.Util.Log;
 using UnityEngine;
 
-namespace Dougong.Util {
+namespace DougongUI.Util {
     public class TimeWatcher : MonoBehaviour {
         private static TimeWatcher _instance;
         public static TimeWatcher instance {
             get {
                 if (_instance == null) {
-                    Debug.LogWarning ("====== Dougong UI ===> no TimeWatcher ins found !");
+                    Debug.LogWarning ("====== DougongUI ===> no TimeWatcher ins found !");
                     _instance = new GameObject ("TimeWatcher").AddComponent<TimeWatcher> ();
                 }
 

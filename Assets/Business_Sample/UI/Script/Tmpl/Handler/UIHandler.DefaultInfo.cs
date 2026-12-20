@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
-using Dougong.Module.UI;
-using Dougong.Util.Notify;
+using DougongUI;
+using DougongUI.Util.Notify;
 
-namespace Dougong.Business.UI {
+namespace DougongUI.Business {
 	public partial class UIHandler {
 		public enum Objs_DefaultInfo {
 			None,

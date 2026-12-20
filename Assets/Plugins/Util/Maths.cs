@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-namespace Dougong.Util {
+namespace DougongUI.Util {
     public static class Maths {
         //		public static bool isOutDate (System.DateTime given, System.DateTime tar) {
         //			int Compare = given.CompareTo(tar);

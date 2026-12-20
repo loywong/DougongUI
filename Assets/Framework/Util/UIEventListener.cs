@@ -2,7 +2,7 @@
 using UnityEngine.EventSystems;
 //UIEventTriggerListener
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	public class UIEventListener : MonoBehaviour, IEventSystemHandler, IPointerEnterHandler, IPointerExitHandler, IPointerDownHandler, IPointerUpHandler, IPointerClickHandler, IUpdateSelectedHandler, ISelectHandler {
 		public delegate void BoolDelegate (GameObject go, bool state);
 		public delegate void FloatDelegate (GameObject go, float delta);

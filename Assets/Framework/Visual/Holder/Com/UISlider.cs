@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
 
-namespace Dougong.Module.UI.Com {
+namespace DougongUI.Com {
 	[RequireComponent (typeof (Slider))]
 	public class UISlider : UIActionBase {
 		//[SerializeField]
@@ -12,7 +12,7 @@ namespace Dougong.Module.UI.Com {
 			_slider = GetComponent<Slider> ();
 #if UNITY_EDITOR
 			if (_slider == null) {
-				Debug.LogError ("======= Dougong UI ===> Don't forget to set slider component reference!");
+				Debug.LogError ("======= DougongUI ===> Don't forget to set slider component reference!");
 			}
 #endif
 
@@ -22,7 +22,7 @@ namespace Dougong.Module.UI.Com {
 		//private readonly float beginRate = 0.2f; 
 		private void OnAction (float value) {
 #if UNITY_EDITOR
-			Debug.Log ("====== Dougong UI ===> onCallEvent : UISlider" + value);
+			Debug.Log ("====== DougongUI ===> onCallEvent : UISlider" + value);
 #endif
 
 			//			float fakeVal = 0f;

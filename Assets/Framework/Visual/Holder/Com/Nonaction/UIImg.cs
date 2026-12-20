@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
 
-namespace Dougong.Module.UI.Com {
+namespace DougongUI.Com {
 	[RequireComponent (typeof (Image))]
 	public class UIImg : MonoBehaviour {
 

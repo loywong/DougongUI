@@ -1,6 +1,6 @@
 # 社区版维护说明
 
-本文说明 **Dougong UI Community Edition** 的维护范围、贡献方式和版本边界。维护策略可能随项目实际情况调整。
+本文说明 **DougongUI Community Edition** 的维护范围、贡献方式和版本边界。维护策略可能随项目实际情况调整。
 
 ## 定位
 

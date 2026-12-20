@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	public class UIStateVisual : MonoBehaviour {
 		[SerializeField]
 		private UIFrameAnimPlayer selectedFrameAnim;

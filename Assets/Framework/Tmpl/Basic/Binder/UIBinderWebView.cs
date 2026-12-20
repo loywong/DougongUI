@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
-using Dougong.Module.UI;
+using DougongUI;
 using UnityEngine;
 
-namespace Dougong.Business.UI {
+namespace DougongUI.Business {
 	using HolderObjs = UIHandler.Objs_WebView;
 
 	public class UIBinderWebView : UIBinder {
@@ -23,7 +23,7 @@ namespace Dougong.Business.UI {
 
 		protected override void OnEnd () {
 			//UINotifyMgr.Broadcast<int> ("UI_CloseWebView", insID);
-			//Dougong.Module.Data.TD.RmvVal("StartUpHaveSystemMailToShow");
+			//DougongUI.Module.Data.TD.RmvVal("StartUpHaveSystemMailToShow");
 		}
 
 		public override void OnBtnClose () {

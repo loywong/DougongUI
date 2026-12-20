@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
-using Dougong.Business.UI;
-using Dougong.Util;
+using DougongUI.Business;
+using DougongUI.Util;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	public sealed class UIBrowsing {
 		private int 							_curUIClass;
 		private Stack<int> 						_uiClassStack;

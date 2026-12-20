@@ -1,15 +1,15 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using Dougong.Business.UI;
-using Dougong.Util;
-using Dougong.Util.Notify;
+using DougongUI.Business;
+using DougongUI.Util;
+using DougongUI.Util.Notify;
 using UnityEngine;
-using UIPanelClass = Dougong.Business.UI.UIPanelClass;
-using UIPanelType = Dougong.Business.UI.UIPanelType;
-using Dougong.Module.UI.HUDText;
+using UIPanelClass = DougongUI.Business.UIPanelClass;
+using UIPanelType = DougongUI.Business.UIPanelType;
+using DougongUI.HUDText;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	public sealed class UIHub {
 		private static UIHub _instance;
 		public static UIHub instance {
@@ -138,7 +138,7 @@ namespace Dougong.Module.UI {
 				NotifyMgr.Broadcast<int> ("UI_LoadUIPanel", (int) uiPanelType);
 			} else {
 #if UNITY_EDITOR
-				Debug.LogWarning ("====== Dougong UI ===> Doesn't fine ui prefab with the uiPanelType: " + uiPanelType.ToString ());
+				Debug.LogWarning ("====== DougongUI ===> Doesn't fine ui prefab with the uiPanelType: " + uiPanelType.ToString ());
 #endif
 			}
 
@@ -154,7 +154,7 @@ namespace Dougong.Module.UI {
 			if (b != null)
 				bg.GetBinder<UIBinderDialogBG> ().onTriggerHostPanel += b.OnBtnClose; //CloseUI(p.insID);
 			else
-				Debug.LogError (Dougong.Util.Log.Format.UI () + "no binder has been constructed for the panel: " + p.typeID.ToString ());
+				Debug.LogError (DougongUI.Util.Log.Format.UI () + "no binder has been constructed for the panel: " + p.typeID.ToString ());
 		}
 
 		public void LoadCheckDialogUI (string title, string des, IDictionary<UIEnum_CheckDlgBtnType, string> btnsTextDict = null, Action<UIEnum_CheckDlgBtnType> onBtnResponce = null) {
@@ -220,7 +220,7 @@ namespace Dougong.Module.UI {
 			if (holder != null) {
 				if (holder.isEmbed) 
 					if (UILinker.instance.CheckPanelIsDialog ((int)holder.typeID)) 
-						Debug.LogError (string.Format(Dougong.Util.Log.Format.UI() + "a embed holder: {0} should not be the dialog type!!!", holder.typeID.ToString()));
+						Debug.LogError (string.Format(DougongUI.Util.Log.Format.UI() + "a embed holder: {0} should not be the dialog type!!!", holder.typeID.ToString()));
 			}
 		}*/
 
@@ -378,7 +378,7 @@ namespace Dougong.Module.UI {
 				return;
 
 #if UNITY_EDITOR
-			Debug.Log ("====== Dougong UI ===> Load: HolderToppest: " + UIHub.instance.GetHolderToppest ().ToString ());
+			Debug.Log ("====== DougongUI ===> Load: HolderToppest: " + UIHub.instance.GetHolderToppest ().ToString ());
 #endif
 			if (UIHub.instance.GetHolderToppest () == UIPanelType.None)
 				NotifyMgr.Broadcast<bool> ("UI_IsUsingUI", false);
@@ -395,7 +395,7 @@ namespace Dougong.Module.UI {
 				return;
 
 #if UNITY_EDITOR
-			Debug.Log ("====== Dougong UI ===> Unload: HolderToppest: " + UIHub.instance.GetHolderToppest ().ToString ());
+			Debug.Log ("====== DougongUI ===> Unload: HolderToppest: " + UIHub.instance.GetHolderToppest ().ToString ());
 #endif
 			if (UIHub.instance.GetHolderToppest () == UIPanelType.None)
 				NotifyMgr.Broadcast<bool> ("UI_IsUsingUI", false);
@@ -447,8 +447,8 @@ namespace Dougong.Module.UI {
 
 		private bool IsGameGlobalEvents () {
 			//新手引导和剧情播放 等游戏全局事件状况下，无法回退
-			//if ((Dougong.Module.Guide.Module_Guide.instance!= null && Dougong.Module.Guide.Module_Guide.instance.isPlaying)
-			//	|| (Dougong.Module.Cutscene.Module_Cutscene.instance != null && Dougong.Module.Cutscene.Module_Cutscene.instance.isPlaying))
+			//if ((DougongUI.Module.Guide.Module_Guide.instance!= null && DougongUI.Module.Guide.Module_Guide.instance.isPlaying)
+			//	|| (DougongUI.Module.Cutscene.Module_Cutscene.instance != null && DougongUI.Module.Cutscene.Module_Cutscene.instance.isPlaying))
 			//	return;
 
 			return false;

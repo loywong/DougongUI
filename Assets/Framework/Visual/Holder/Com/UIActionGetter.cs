@@ -2,7 +2,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Dougong.Module.UI.Com {
+namespace DougongUI.Com {
 	public class UIActionGetter : MonoBehaviour {
 		[SerializeField]
 		private GameObject btnObj;

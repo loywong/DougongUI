@@ -7,7 +7,7 @@
 /// Pairs are a particular case of tuple.
 /// </summary>
 
-namespace Dougong.Util {
+namespace DougongUI.Util {
 	public class Pair<T, U> {
 		public T first;
 		public U second;

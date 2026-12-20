@@ -1,11 +1,11 @@
 ﻿using System.Collections.Generic;
 using System.Reflection;
-using Dougong.Business.UI;
-using Dougong.Util;
+using DougongUI.Business;
+using DougongUI.Util;
 using UnityEditor;
 using UnityEngine;
 
-namespace Dougong.Module.UI.Com {
+namespace DougongUI.Com {
 	[CustomEditor (typeof (UILst_Mid))]
 	public class Editor_UICom_LstMid : Editor {
 

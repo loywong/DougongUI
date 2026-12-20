@@ -1,11 +1,11 @@
 ﻿#pragma warning disable 0649//ignore default value null
 using System;
 using System.Collections.Generic;
-using Dougong.Business.UI;
+using DougongUI.Business;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Dougong.Module.UI.Com {
+namespace DougongUI.Com {
 	/// <summary>
 	/// 1, normal(dynamic)
 	/// 2, mid 以中心两侧扩展
@@ -267,7 +267,7 @@ namespace Dougong.Module.UI.Com {
 
 		private void ResetNewLoadGameObj (GameObject itemGameObj) {
 			if (itemGameObj == null) {
-				Debug.LogError ("====== Dougong UI ===> Don't forget to set list item reference with prefab name: " + itemPanelPrefab);
+				Debug.LogError ("====== DougongUI ===> Don't forget to set list item reference with prefab name: " + itemPanelPrefab);
 			} else {
 				Transform itemTrans = itemGameObj.transform;
 				itemTrans.SetParent (transform);
@@ -286,7 +286,7 @@ namespace Dougong.Module.UI.Com {
 				itemTrans.GetComponent<RectTransform> ().sizeDelta = new Vector2 (itemWidth, itemHeight);
 			} else {
 				//#if UNITY_EDITOR
-				//Debug.LogWarning ("====== Dougong UI ===> use the item loaded default size.");
+				//Debug.LogWarning ("====== DougongUI ===> use the item loaded default size.");
 				//#endif
 				itemWidth = itemTrans.GetComponent<RectTransform> ().sizeDelta.x;
 				itemHeight = itemTrans.GetComponent<RectTransform> ().sizeDelta.y;
@@ -475,13 +475,13 @@ namespace Dougong.Module.UI.Com {
 			if (isDynamic) {
 				if (isV && columns == 0) {
 #if UNITY_EDITOR
-					Debug.LogWarning ("====== Dougong UI ===> columns value can't be 0! for the list of holder: " + hostHolderInsID);
+					Debug.LogWarning ("====== DougongUI ===> columns value can't be 0! for the list of holder: " + hostHolderInsID);
 #endif
 					columns = 1;
 				}
 				if (isU && rows == 0) {
 #if UNITY_EDITOR
-					Debug.LogWarning ("====== Dougong UI ===> rows value can't be 0! for the list of holder: " + hostHolderInsID);
+					Debug.LogWarning ("====== DougongUI ===> rows value can't be 0! for the list of holder: " + hostHolderInsID);
 #endif
 					rows = 1;
 				}
@@ -512,7 +512,7 @@ namespace Dougong.Module.UI.Com {
 					gameObjList[i].GetComponent<UIHolder> ().onCallEvent4List = OnClickFromItem;
 				} else {
 #if UNITY_EDITOR
-					Debug.LogWarning ("====== Dougong UI ===> Dont forget add UIHolder for list item!!! on holder with ID: " + hostHolderInsID);
+					Debug.LogWarning ("====== DougongUI ===> Dont forget add UIHolder for list item!!! on holder with ID: " + hostHolderInsID);
 #endif
 				}
 
@@ -591,7 +591,7 @@ namespace Dougong.Module.UI.Com {
 			//	_realShowItemCount = Mathf.Min(_infoCount, gameObjList.Count);
 			//	if (gameObjList.Count < _infoCount) {
 			//		#if UNITY_EDITOR
-			//		Debug.LogWarning ("====== Dougong UI ===> no enough item containers for the static list!");
+			//		Debug.LogWarning ("====== DougongUI ===> no enough item containers for the static list!");
 			//		#endif
 			//	}
 			//}
@@ -789,7 +789,7 @@ namespace Dougong.Module.UI.Com {
 					//ToggleItemVisibility (gameObjList [i], true);
 
 					if (gameObjList[i].GetComponent<UIHolder> () == null) {
-						Debug.LogWarning ("====== Dougong UI ===> Don't forget to add UIHolder to the list component on the panel with holder id: " + hostHolderInsID);
+						Debug.LogWarning ("====== DougongUI ===> Don't forget to add UIHolder to the list component on the panel with holder id: " + hostHolderInsID);
 					} else {
 						uiholdType = gameObjList[i].GetComponent<UIHolder> ().typeID;
 						uiholdInstanceID = gameObjList[i].GetComponent<UIHolder> ().insID;
@@ -802,7 +802,7 @@ namespace Dougong.Module.UI.Com {
 		//for one row and one Column
 		private int _curShowMinIdx = 0;
 		private void Next (GameObject go) {
-			Debug.Log ("====== Dougong UI ===> list press btnNext: " + go.name);
+			Debug.Log ("====== DougongUI ===> list press btnNext: " + go.name);
 
 			if (transform.GetComponent<RectTransform> ().anchoredPosition.x <= scrollView.GetComponent<RectTransform> ().sizeDelta.x - _realShowItemCount * itemWidth + itemWidth)
 				return;
@@ -812,7 +812,7 @@ namespace Dougong.Module.UI.Com {
 				MoveCon (1);
 		}
 		private void Prev (GameObject go) {
-			Debug.Log ("====== Dougong UI ===> list press btnPrev: " + go.name);
+			Debug.Log ("====== DougongUI ===> list press btnPrev: " + go.name);
 			if (transform.GetComponent<RectTransform> ().anchoredPosition.x >= 0)
 				return;
 			_curShowMinIdx--;

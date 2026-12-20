@@ -2,7 +2,7 @@
 //using UnityEngine.UI;
 //using System.Collections.Generic;
 //
-//namespace Dougong.Module.UI.HUDText
+//namespace DougongUI.HUDText
 //{
 //	public class UHUDText
 //	{
@@ -68,7 +68,7 @@
 //
 //		public GameObject CreateText(string text, Vector2 pos, Color color, int size, string asset)
 //	    {
-//			GameObject tConObj = Dougong.Module.Asset.Module_Asset.instance.LoadPanel(asset) as GameObject;
+//			GameObject tConObj = DougongUI.Module.Asset.Module_Asset.instance.LoadPanel(asset) as GameObject;
 //			SetConPos (tConObj, pos);
 //
 //	        //Create new text info to instatiate 
@@ -88,7 +88,7 @@
 //
 //		public GameObject CreateText_Bubble(string text, Vector2 pos, float duration, string asset)
 //		{
-//			GameObject tConObj = Dougong.Module.Asset.Module_Asset.instance.LoadPanel(asset) as GameObject;
+//			GameObject tConObj = DougongUI.Module.Asset.Module_Asset.instance.LoadPanel(asset) as GameObject;
 //
 //			//Create new text info to instatiate 
 //			UText item = tConObj.GetComponent<UText>();
@@ -105,7 +105,7 @@
 //
 //		public GameObject CreateText_SkillTip(Vector2 pos, bool isEnemy, string asset)
 //		{
-//			GameObject tConObj = Dougong.Module.Asset.Module_Asset.instance.LoadPanel(asset) as GameObject;
+//			GameObject tConObj = DougongUI.Module.Asset.Module_Asset.instance.LoadPanel(asset) as GameObject;
 //            if (tConObj != null)
 //            {
 //                UText item = tConObj.GetComponent<UText>();

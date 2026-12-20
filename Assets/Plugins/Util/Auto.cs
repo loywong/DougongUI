@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Dougong.Util {
+namespace DougongUI.Util {
 	public static class Auto {
 		public static List<T> CreateFeatures<T> () {
 			//use class
@@ -15,7 +15,7 @@ namespace Dougong.Util {
 			var fs = new List<T> ();
 			for (int i = 0; i < types.Length; i++) {
 #if UNITY_EDITOR
-				Debug.Log ("====== Dougong ===> " + types[i].Name);
+				Debug.Log ("====== DougongUI ===> " + types[i].Name);
 #endif
 
 				var f = (T) Activator.CreateInstance (types[i]);

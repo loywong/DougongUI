@@ -1,9 +1,9 @@
 ﻿#pragma warning disable 0649//ignore default value null
 using System.Collections.Generic;
-using Dougong.Util.Notify;
+using DougongUI.Util.Notify;
 using UnityEngine;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	public enum UIEventType {
 		None,
 		GoldOnTarget,

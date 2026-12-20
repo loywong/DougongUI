@@ -1,9 +1,9 @@
 ﻿#pragma warning disable 0649//ignore default value null
 using System.Collections.Generic;
-using Dougong.Util;
+using DougongUI.Util;
 using UnityEngine;
 
-namespace Dougong.Module.UI.Com {
+namespace DougongUI.Com {
 	public class UIGroup : UIActionBase, IGroup {
 		[SerializeField]
 		private List<GameObject> _actionObjList;
@@ -66,7 +66,7 @@ namespace Dougong.Module.UI.Com {
 		private void InitAllGameObjs () {
 			for (int i = 0; i < _actionObjList.Count; i++) {
 				if (_actionObjList[i] == null) {
-					Debug.LogError ("====== Dougong UI ===> _actionObjList is null!");
+					Debug.LogError ("====== DougongUI ===> _actionObjList is null!");
 					continue;
 				}
 				if (_actionObjList[i].GetComponent<UIActionBase> () == null) {
@@ -75,7 +75,7 @@ namespace Dougong.Module.UI.Com {
 						//------------------------------
 						isSwapEnable = true;
 						if (_dragItemCon == null)
-							Debug.LogWarning ("====== Dougong UI ===> No containter for dragged item!");
+							Debug.LogWarning ("====== DougongUI ===> No containter for dragged item!");
 						_actionObjList[i].GetComponent<UIActionGetter> ()._dragItemCon = _dragItemCon;
 						//------------------------------
 
@@ -83,8 +83,8 @@ namespace Dougong.Module.UI.Com {
 						_actionObjList[i].GetComponent<UIActionGetter> ().currHolderInsID = hostHolderInsID;
 						_actionObjList[i].GetComponent<UIActionGetter> ().onCallEvent = OnSelectTab;
 					} else {
-						//Debug.LogWarning ($"====== Dougong UI ===> Don't forget to operate callback script on ui group component with id: {currEventID}, on holder panel: {hostHolderInsID}");
-						Debug.LogWarning (string.Format ("====== Dougong UI ===> Don't forget to operate callback script on ui group component with id: {0}, on holder panel: {1}", curEventID, hostHolderInsID));
+						//Debug.LogWarning ($"====== DougongUI ===> Don't forget to operate callback script on ui group component with id: {currEventID}, on holder panel: {hostHolderInsID}");
+						Debug.LogWarning (string.Format ("====== DougongUI ===> Don't forget to operate callback script on ui group component with id: {0}, on holder panel: {1}", curEventID, hostHolderInsID));
 					}
 				} else {
 					isSwapEnable = false;
@@ -99,7 +99,7 @@ namespace Dougong.Module.UI.Com {
 
 		private void OnSelectTab (int tempIdxID, params object[] arr) {
 			//Debug.Log ("OnSelectTab, tab_idx: " + tempIdxID);
-			//Debug.Log ("====== Dougong UI / UIGroup ===> OnSelectTab, arr length: " + arr.Length);
+			//Debug.Log ("====== DougongUI / UIGroup ===> OnSelectTab, arr length: " + arr.Length);
 			//Debug.Log ("OnSelectTab, (int)arr[0]: " + (int)arr[0]);//panel holder id
 			//Debug.Log ("OnSelectTab, (int)arr[1]: " + (int)arr[1]);//???
 
@@ -202,12 +202,12 @@ namespace Dougong.Module.UI.Com {
 		//		[UIActionAtt ((int)Evts_Test.Group_Test, UIPanelType.Test)]
 		//		public void Group_Test (params object[] arr)
 		//		{
-		//			UnityEngine.Debug.LogWarning (" ====== Dougong UI ===> Group_Test: " + arr.Length);
+		//			UnityEngine.Debug.LogWarning (" ====== DougongUI ===> Group_Test: " + arr.Length);
 		//
 		//			if (arr.Length >= 3) {
-		//				UnityEngine.Debug.LogWarning (" ====== Dougong UI ===> Group_Test 0: " + (int)arr[1]);
-		//				UnityEngine.Debug.LogWarning (" ====== Dougong UI ===> Group_Test 1: " + (int)arr[0]);
-		//				UnityEngine.Debug.LogWarning (" ====== Dougong UI ===> Group_Test 2: " + (int)arr[2]);
+		//				UnityEngine.Debug.LogWarning (" ====== DougongUI ===> Group_Test 0: " + (int)arr[1]);
+		//				UnityEngine.Debug.LogWarning (" ====== DougongUI ===> Group_Test 1: " + (int)arr[0]);
+		//				UnityEngine.Debug.LogWarning (" ====== DougongUI ===> Group_Test 2: " + (int)arr[2]);
 		//
 		//				//UIHub.instance.GetBinder<UIBinderTest> ((int)arr [0]).SwapActorsSequence ((UIActionType)(int)arr [1], (int)arr [2]);
 		//			}

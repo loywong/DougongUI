@@ -2,7 +2,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Dougong.Module.UI.HudAction {
+namespace DougongUI.HudAction {
 	public class UHUDAction : MonoBehaviour {
 		private static UHUDAction _instance = null;
 		public static UHUDAction instance {
@@ -36,16 +36,16 @@ namespace Dougong.Module.UI.HudAction {
 		//
 		//		private void Init()
 		//		{
-		//			if(Dougong.Module.Cameras.Module_Camera.instance != null)
-		//				_camera = Dougong.Module.Cameras.Module_Camera.instance.GetCurCamera ();
+		//			if(DougongUI.Module.Cameras.Module_Camera.instance != null)
+		//				_camera = DougongUI.Module.Cameras.Module_Camera.instance.GetCurCamera ();
 		//			
 		//			if (this.CanvasParent == null)
 		//				//UGUI.UGUIUtil.CreateCanvas().transform;
-		//				Debug.LogWarning("====== Dougong UI ===> HUD / Action: Don't forget to set CanvasRoot");
+		//				Debug.LogWarning("====== DougongUI ===> HUD / Action: Don't forget to set CanvasRoot");
 		//			
 		//			if (this.ImagePrefab == null)
 		//				//UGUIUtil.CreateImage();
-		//				Debug.LogWarning("====== Dougong UI ===> HUD / Action: Don't forget to set ImagePrefab");
+		//				Debug.LogWarning("====== DougongUI ===> HUD / Action: Don't forget to set ImagePrefab");
 		//		}
 
 		public void SetCamera (Camera cam) {

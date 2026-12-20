@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
 
-namespace Dougong.Module.UI.HudAction {
+namespace DougongUI.HudAction {
 	public class UAction : MonoBehaviour {
 		public CanvasGroup layoutRoot = null;
 		public Text insText = null;

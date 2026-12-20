@@ -8,7 +8,7 @@
  * Maintain		: //[date] desc
  ****************************************************************/
 
-namespace Dougong {
+namespace DougongUI {
 	public enum Enum_GameState {
 		None = -1,
 		Login = 0,

@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
-using Dougong.Module.UI;
+using DougongUI;
 using UnityEngine;
 
-namespace Dougong.Business.UI {
+namespace DougongUI.Business {
 	using HolderObjs = UIHandler.Objs_CheckDialog_Notify;
 
 	public class UIBinderCheckDialog_Notify : UIBinder {

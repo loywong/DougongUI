@@ -1,12 +1,12 @@
 ﻿#pragma warning disable 0649//ignore default value null
 using System;
-using Dougong.Business.UI;
+using DougongUI.Business;
 using UnityEngine;
 
 /// <summary>
 /// !!!!!!!!!!!!!!!!!!!!!!!!!!!! load and unload automatically !!!!!!!!!!!!!!!!!!!!!!!!
 /// </summary>
-namespace Dougong.Module.UI.Com {
+namespace DougongUI.Com {
 	public class UISonGeneral : MonoBehaviour {
 		[SerializeField]
 		private GameObject _parentHolder;
@@ -64,7 +64,7 @@ namespace Dougong.Module.UI.Com {
 				//----------------- load item ui -----------------
 
 				if (itemGameObj == null) {
-					Debug.LogError ("====== Dougong UI ===> doesn't find the prefab with name: " + _sonPanelPrefab);
+					Debug.LogError ("====== DougongUI ===> doesn't find the prefab with name: " + _sonPanelPrefab);
 				} else {
 					itemGameObj.transform.SetParent (transform);
 					itemGameObj.GetComponent<RectTransform> ().anchoredPosition3D = Vector3.zero;

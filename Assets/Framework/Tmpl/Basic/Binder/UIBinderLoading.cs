@@ -1,7 +1,7 @@
-﻿using Dougong.Module.UI;
-using Dougong.Util.Notify;
+﻿using DougongUI;
+using DougongUI.Util.Notify;
 
-namespace Dougong.Business.UI {
+namespace DougongUI.Business {
 	using HolderObjs = UIHandler.Objs_Loading;
 
 	public class UIBinderLoading : UIBinder {
@@ -10,7 +10,7 @@ namespace Dougong.Business.UI {
 			set {
 				if (_progress != value) {
 					//#if UNITY_EDITOR
-					//UnityEngine.Debug.Log ("====== Dougong UI ======> loading progress : " + value);
+					//UnityEngine.Debug.Log ("====== DougongUI ======> loading progress : " + value);
 					//#endif
 					_progress = value;
 					onUpdateProg ((int) HolderObjs.Prog_Loader, value * 100f, 100f);

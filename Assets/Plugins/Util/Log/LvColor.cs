@@ -1,4 +1,4 @@
-﻿namespace Dougong.Util.Log {
+﻿namespace DougongUI.Util.Log {
 	public enum Enum_LvColor {
 		//		eLogLevelAll   = 0Xff0000,// default
 		eLogLevelInfo = 0X92ff00, // Info

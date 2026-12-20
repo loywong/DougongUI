@@ -2,7 +2,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Dougong.Module.UI.Com {
+namespace DougongUI.Com {
 	public class UILocker : MonoBehaviour {
 		[SerializeField]
 		private GameObject _con;

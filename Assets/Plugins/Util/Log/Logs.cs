@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
 
-namespace Dougong.Util.Log {
+namespace DougongUI.Util.Log {
 	public class Logs {
 		public enum ELogLevel {
 			eLogLevelAll = 0x0, // All

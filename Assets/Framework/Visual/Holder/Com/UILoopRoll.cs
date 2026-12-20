@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Dougong.Module.UI.Com {
+namespace DougongUI.Com {
 	public class UILoopRoll : MonoBehaviour {
 		[SerializeField]
 		private float interval; //如果不用恒定的时间，也可以用Time.deltaTime实现

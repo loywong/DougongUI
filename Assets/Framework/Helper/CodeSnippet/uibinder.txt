@@ -1,6 +1,6 @@
-using Dougong.Module.UI;
+using DougongUI;
 
-namespace Dougong.Business.UI {
+namespace DougongUI.Business {
 	using HolderObjs = UIHandler.Objs_$expression$;
 
 	public class UIBinder$expression$ : UIBinder {

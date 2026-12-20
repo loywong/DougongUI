@@ -1,11 +1,11 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Reflection;
-using Dougong.Business.UI;
+using DougongUI.Business;
 using UnityEditor;
 using UnityEngine;
 
-namespace Dougong.Module.UI.Com {
+namespace DougongUI.Com {
 	public static class Editor_Layout_UILst {
 		[Flags]
 		public enum EditorListOption {
@@ -85,7 +85,7 @@ namespace Dougong.Module.UI.Com {
 							ResetForList (list, type, panelTypeID, curObjListCount, isForceExpanded);
 						} else {
 #if UNITY_EDITOR
-							Debug.LogWarning ("====== Dougong UI ===> no object Names enum defined for the panel type: " + ((UIPanelType) panelTypeID).ToString ());
+							Debug.LogWarning ("====== DougongUI ===> no object Names enum defined for the panel type: " + ((UIPanelType) panelTypeID).ToString ());
 #endif
 						}
 					} else if (type == UIHolderListType.EventList) {
@@ -97,7 +97,7 @@ namespace Dougong.Module.UI.Com {
 							ResetForList (list, type, panelTypeID, curEvtListCount, isForceExpanded);
 						} else {
 #if UNITY_EDITOR
-							Debug.LogWarning ("====== Dougong UI ===> no event Names enum defined for the panel type: " + ((UIPanelType) panelTypeID).ToString ());
+							Debug.LogWarning ("====== DougongUI ===> no event Names enum defined for the panel type: " + ((UIPanelType) panelTypeID).ToString ());
 #endif
 						}
 					}
@@ -124,7 +124,7 @@ namespace Dougong.Module.UI.Com {
 				//Debug.LogError ("item.type:" + item.enumNames);
 
 				//if (item.FindPropertyRelative ("obj").objectReferenceValue != null)
-				//	Debug.Log ("====== Dougong UI ===> list game object:" + item.FindPropertyRelative ("obj").objectReferenceValue.ToString ());
+				//	Debug.Log ("====== DougongUI ===> list game object:" + item.FindPropertyRelative ("obj").objectReferenceValue.ToString ());
 
 				if (type != UIHolderListType.SystemBuildIn) {
 					//if (item.isExpanded) {

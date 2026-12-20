@@ -1,6 +1,6 @@
 ﻿using UnityEditor;
 
-namespace Dougong.Module.UI.HUDText {
+namespace DougongUI.HUDText {
 	//[CustomEditor(typeof(UHUDText))]
 	public class UHUDTextEditor : Editor {
 		//		private UHUDText m_Target = null;

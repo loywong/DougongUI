@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using System.Linq;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	public sealed class UIScene {
 		private static UIScene _uiScene;
 		public static UIScene instance {
@@ -35,9 +35,9 @@ namespace Dougong.Module.UI {
 		}
 
 		public void EnterScene (int sceneID) {
-			//UnityEngine.Debug.LogError ("load scene: " + (Dougong.Entry.INI.GameState)sceneID);
+			//UnityEngine.Debug.LogError ("load scene: " + (DougongUI.Entry.INI.GameState)sceneID);
 			if (sceneID == -1) {
-				UnityEngine.Debug.LogError ("====== Dougong UI ===> Error game scene entered !");
+				UnityEngine.Debug.LogError ("====== DougongUI ===> Error game scene entered !");
 				return;
 			}
 
@@ -95,7 +95,7 @@ namespace Dougong.Module.UI {
 			//			
 			//			//2,exit current scene
 			//			if ((GameState)curSceneID == GameState.Lobby)
-			//				Dougong.Business.UI.UIScene_Lobby.instance.OnExit();
+			//				DougongUI.Business.UIScene_Lobby.instance.OnExit();
 			//
 			return true;
 		}

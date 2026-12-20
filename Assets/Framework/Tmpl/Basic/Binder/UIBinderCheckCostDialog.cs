@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
-using Dougong.Module.UI;
+using DougongUI;
 using UnityEngine;
 
-namespace Dougong.Business.UI {
+namespace DougongUI.Business {
     using HolderObjs = UIHandler.Objs_CheckCostDialog;
 
     public class UIBinderCheckCostDialog : UIBinder {

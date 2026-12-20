@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-namespace Dougong.Module.UI.Com {
+namespace DougongUI.Com {
 	public static class UIFunc_Lst {
 		public static void CheckPrevNextBtnVisble (
 			GameObject btnNext,

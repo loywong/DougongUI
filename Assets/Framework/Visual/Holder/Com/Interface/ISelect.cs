@@ -1,4 +1,4 @@
-﻿namespace Dougong.Module.UI {
+﻿namespace DougongUI {
 	public interface ISelect {
 		void SetSelectState (bool isSelect);
 	}

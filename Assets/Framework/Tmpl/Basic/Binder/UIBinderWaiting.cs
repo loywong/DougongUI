@@ -1,8 +1,8 @@
-﻿using Dougong.Module.UI;
-using Dougong.Util;
+﻿using DougongUI;
+using DougongUI.Util;
 using UnityEngine;
 
-namespace Dougong.Business.UI {
+namespace DougongUI.Business {
 	using HolderObjs = UIHandler.Objs_CommonWaiting;
 
 	public class UIBinderWaiting : UIBinder {

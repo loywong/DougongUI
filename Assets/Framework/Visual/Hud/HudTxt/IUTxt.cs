@@ -1,4 +1,4 @@
-﻿namespace Dougong.Module.UI.HUDText {
+﻿namespace DougongUI.HUDText {
     public interface IUTxt {
         void CompleteAnim ();
     }

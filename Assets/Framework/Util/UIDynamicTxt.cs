@@ -3,10 +3,10 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
-//using Dougong.Business.UI;
+//using DougongUI.Business;
 using System.Text;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	[System.Serializable]
 	public class DynamicTxtConState {
 		public int style;
@@ -100,12 +100,12 @@ namespace Dougong.Module.UI {
 
 		void Awake () {
 			if (con == null)
-				Debug.LogError ("====== Dougong UI ===> no container set onto the UIDynamicTxt!");
+				Debug.LogError ("====== DougongUI ===> no container set onto the UIDynamicTxt!");
 			else
 				conRT = con.transform.GetComponent<RectTransform> ();
 
 			if (txt == null)
-				Debug.LogError ("====== Dougong UI ===> no text component attached onto the UIDynamicTxt!");
+				Debug.LogError ("====== DougongUI ===> no text component attached onto the UIDynamicTxt!");
 		}
 
 		private int curIdxInLst = -1;

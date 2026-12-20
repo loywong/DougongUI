@@ -4,16 +4,16 @@ using System;
 using System.Collections.Generic;
 using System.Reflection;
 
-using Dougong.Module.UI.Com;
-using Dougong.Util;
-using Dougong.Util.Notify;
-using Dougong.Util.Log;
+using DougongUI.Com;
+using DougongUI.Util;
+using DougongUI.Util.Notify;
+using DougongUI.Util.Log;
 
-using UIHandler = Dougong.Business.UI.UIHandler;
-using UIPanelClass = Dougong.Business.UI.UIPanelClass;
-using UIPanelType = Dougong.Business.UI.UIPanelType;
+using UIHandler = DougongUI.Business.UIHandler;
+using UIPanelClass = DougongUI.Business.UIPanelClass;
+using UIPanelType = DougongUI.Business.UIPanelType;
 
-namespace Dougong.Module.UI {
+namespace DougongUI {
 	public sealed class UILinker {
 		private static UILinker _instance;
 		public static UILinker instance {
@@ -130,7 +130,7 @@ namespace Dougong.Module.UI {
 				holder.GetBinder ().OnAwake ();
 
 			//#if UNITY_EDITOR
-			//Debug.Log(Dougong.Comment.UI() + "Type: " + holder.typeID.ToString() + " / insID: " + holder.insID.ToString());
+			//Debug.Log(DougongUI.Comment.UI() + "Type: " + holder.typeID.ToString() + " / insID: " + holder.insID.ToString());
 			//#endif
 		}
 
@@ -152,7 +152,7 @@ namespace Dougong.Module.UI {
 		}
 
 		public void ResetUIHolder (UIHolder uiHolder) {
-			//TODO [Dougong UI]:set ui Holder Default layout by it's binder!!!
+			//TODO [DougongUI]:set ui Holder Default layout by it's binder!!!
 		}
 
 		private void HandleHolderDelegate (UIHolder holder, bool isAdd) {
@@ -200,7 +200,7 @@ namespace Dougong.Module.UI {
 					return cachePanelAssetDict[p.ToString ()].ToArray ();
 			}
 
-			Debug.LogWarning ("====== Dougong UI ===> No such enum element : " + p);
+			Debug.LogWarning ("====== DougongUI ===> No such enum element : " + p);
 			return new string[] { "" };
 		}
 
@@ -234,7 +234,7 @@ namespace Dougong.Module.UI {
 				}
 			} else {
 #if UNITY_EDITOR
-				Debug.LogWarningFormat ("====== Dougong UI ===> holder id: {0} had been removed !", holderID);
+				Debug.LogWarningFormat ("====== DougongUI ===> holder id: {0} had been removed !", holderID);
 #endif
 			}
 		}
@@ -441,7 +441,7 @@ namespace Dougong.Module.UI {
 		}
 
 		public void UpdateLstInfi<T> (int holderID, int objID, List<T> listInfo) {
-			//TODO [Dougong UI]: implement the infinite list
+			//TODO [DougongUI]: implement the infinite list
 			//uiHolderDict[holderID].SetListCon(objID, listInfo??new List<T>());
 			//UpdateStateEff (holderID, objID, UIStateType.ValueChange);
 		}
@@ -491,7 +491,7 @@ namespace Dougong.Module.UI {
 					cachePanelClassDict[field.Name] = ((UIPrefabDesc) objs[0]).prefabClass;
 				} else {
 #if UNITY_EDITOR
-					Debug.Log ("====== Dougong UI ===> no panel found for UIPanelType: " + field.Name + " when Cache Panel Asset!");
+					Debug.Log ("====== DougongUI ===> no panel found for UIPanelType: " + field.Name + " when Cache Panel Asset!");
 #endif
 				}
 			}
@@ -512,7 +512,7 @@ namespace Dougong.Module.UI {
 			}
 		}
 
-		// = false, = Dougong.Module.Asset.Enum_AssetType.UI_General
+		// = false, = DougongUI.Module.Asset.Enum_AssetType.UI_General
 		//和UIHub.instance.LoadUI 不一样，不需要判断是dialog就要加载darkBG
 		public GameObject LoadUI4ChildHolder (string uiPanelPrefab) { //, bool isDialog, Enum_UIAsset assetType
 			//			if (isDialog) {
@@ -524,7 +524,7 @@ namespace Dougong.Module.UI {
 			return UIAsset.instance.LoadPanelByName (uiPanelPrefab, Enum_UIAsset.Son);
 		}
 
-		// = Dougong.Module.Asset.Enum_AssetType.UI_General
+		// = DougongUI.Module.Asset.Enum_AssetType.UI_General
 		//和UIHub.instance.LoadUI 不一样，不需要判断是dialog就要加载darkBG
 		public GameObject LoadUI4ChildHolder (UIPanelType uiPanelType) { //, Enum_UIAsset assetType
 			//			bool isDialog = CheckPanelIsDialog ((int)uiPanelType);

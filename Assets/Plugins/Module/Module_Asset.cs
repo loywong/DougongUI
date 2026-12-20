@@ -3,12 +3,12 @@ using System.Collections.Generic;
 using System.IO;
 using System.Text;
 
-//using Dougong.Module.Asset.Patch;
-using Dougong.Util;
+//using DougongUI.Module.Asset.Patch;
+using DougongUI.Util;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
-namespace Dougong.Module.Asset {
+namespace DougongUI.Module.Asset {
 	public sealed class Module_Asset : MonoBehaviour {
 		public enum Enum_LoadMode {
 			DirectReference,
@@ -32,7 +32,7 @@ namespace Dougong.Module.Asset {
 		public static Module_Asset instance {
 			get {
 				if (_instance == null)
-					Debug.LogError ("====== Dougong / Moduel / Asset ===> No Asset Module  found !");
+					Debug.LogError ("====== DougongUI / Moduel / Asset ===> No Asset Module  found !");
 
 				return _instance;
 			}
@@ -74,7 +74,7 @@ namespace Dougong.Module.Asset {
 				s = item.text;
 				Resources.UnloadAsset (item);
 			} else {
-				//Dougong.Util.LogMgr.Log_Error ("Failed to load file: " + name);
+				//DougongUI.Util.LogMgr.Log_Error ("Failed to load file: " + name);
 #if UNITY_EDITOR
 				UnityEngine.Debug.LogError ("Failed to load txt file: " + fileName);
 #endif
@@ -171,7 +171,7 @@ namespace Dougong.Module.Asset {
 			if (spriteRefCacheDict.ContainsKey (imgName))
 				return spriteRefCacheDict[imgName] as Sprite;
 			else
-				Debug.LogWarning ("====== Dougong / Module / Asset ===> Sprite: " + imgName + ", hasn't found in all atlases");
+				Debug.LogWarning ("====== DougongUI / Module / Asset ===> Sprite: " + imgName + ", hasn't found in all atlases");
 
 			return sp;
 		}
@@ -207,11 +207,11 @@ namespace Dougong.Module.Asset {
 				if (assetLoadMode == Enum_LoadMode.DirectReference) {
 					//					prefabRef = GetPrefab_DirectRef (prefabName, type);
 				} else if (assetLoadMode == Enum_LoadMode.ResourceLoad) {
-					//Dougong.Util.Pool.ObjectsPool.GetPooledObject (prefabName);
+					//DougongUI.Util.Pool.ObjectsPool.GetPooledObject (prefabName);
 					prefabRef = Resources.Load (prefabName) as GameObject;
 				} else if (assetLoadMode == Enum_LoadMode.PersistentDataPath) {
 #if UNITY_EDITOR
-					Debug.LogError ("====== Dougong UI ===> Assets load mode WWW has not been implemented!");
+					Debug.LogError ("====== DougongUI ===> Assets load mode WWW has not been implemented!");
 #endif
 				}
 
@@ -227,7 +227,7 @@ namespace Dougong.Module.Asset {
 			GameObject prefabRef = GetPrefabRef (prefabName, type);
 			if (prefabRef == null) {
 #if UNITY_EDITOR
-				Debug.LogError ("====== Dougong UI ===> Asset has not been find!" + prefabName);
+				Debug.LogError ("====== DougongUI ===> Asset has not been find!" + prefabName);
 #endif
 			} else {
 				gameObj = GameObject.Instantiate (prefabRef) as GameObject;
@@ -260,7 +260,7 @@ namespace Dougong.Module.Asset {
 				//}
 			} else {
 #if UNITY_EDITOR
-				Debug.LogWarning ("====== Dougong UI ===> Instantiate failed with : " + prefabName);
+				Debug.LogWarning ("====== DougongUI ===> Instantiate failed with : " + prefabName);
 #endif
 			}
 

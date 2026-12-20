@@ -1,7 +1,7 @@
-﻿using Dougong.Module.UI;
-using Dougong.Util.Notify;
+﻿using DougongUI;
+using DougongUI.Util.Notify;
 
-namespace Dougong.Business.UI {
+namespace DougongUI.Business {
 	public sealed class UILogic : UILogicBase {
 		private static UILogic uiLogic;
 		public static UILogic instance {
