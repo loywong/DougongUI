@@ -108,7 +108,7 @@ Assets/
 
 ## 社区版与维护
 
-- 本仓库是免费的 **Community Edition**，以 MIT 许可发布。
+- 本仓库是免费的 **Community Edition**，以 MIT 许可发布；版本记录见 [CHANGELOG.md](CHANGELOG.md)，当前基线为 `v1.0.0`。
 - 当前维护重点是严重缺陷、安全性问题、导入/编译阻断以及基线版本的明显兼容性问题。
 - 不承诺固定发布时间、响应时限或长期支持周期；欢迎通过 GitHub Issues 提交可复现的问题。
 - 外部代码贡献在合并前需要先与维护者确认贡献许可安排，详见 [MAINTAINING.md](MAINTAINING.md)。
