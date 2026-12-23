@@ -8,6 +8,8 @@
 
 > 本仓库是 **DougongUI Community Edition（社区版）**，采用 MIT 许可，面向学习、独立项目与团队基础使用。社区版以稳定为主，采用尽力而为的小幅维护策略，详见 [MAINTAINING.md](MAINTAINING.md)。
 
+> 项目中文介绍 Blog：[UnityUI 框架 LowoUN-UI](https://www.loywong.com/unityui%e6%a1%86%e6%9e%b6lowoun-ui/)（写于前身 LowoUN-UI 时期，最新状态以本 README 与 [CHANGELOG.md](CHANGELOG.md) 为准）
+
 ## English Summary
 
 **DougongUI** is a convention-first, composable UI framework for Unity based on UGUI. It combines strongly typed panel lifecycle and routing (`UIHub`, `UILinker`, `UIScene`), declarative object/event binding through `UIHolder` and custom Inspectors, `UIHandler` + `UIBinder` templates, reusable list/HUD/animation components, and text-driven panel configuration. Released under the MIT License as the **Community Edition**, it is designed for learning, indie projects, and team foundations. The full documentation is currently in Chinese; see the quick start below to run the sample scenes in Unity `2021.3.8f1`.
